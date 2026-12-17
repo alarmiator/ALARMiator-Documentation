@@ -4,12 +4,19 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: read
+      issues: write
 
     steps:
       - name: Checkout repository
@@ -32,3 +39,33 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./build
           publish_branch: gh-pages
+
+      - name: Wait for GitHub Pages to publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/gh-pages" --jq .sha)
+          for _ in $(seq 60); do
+            result=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$sha" --jq '[.workflow_runs[] | select(.path == "dynamic/pages/pages-build-deployment")][0].conclusion // empty')
+            case "$result" in
+              success) exit 0 ;;
+              "") sleep 10 ;;
+              *) echo "::error::GitHub Pages deployment ended with: $result"; exit 1 ;;
+            esac
+          done
+          echo "::error::GitHub Pages did not publish $sha within 10 minutes"
+          exit 1
+
+      - name: Open an issue if the deployment failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="GitHub Pages deployment failed"
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "@N0tAScooby failed again: $RUN_URL"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "@N0tAScooby the deployment failed: $RUN_URL"
+          fi
