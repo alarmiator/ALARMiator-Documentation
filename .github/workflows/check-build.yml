@@ -14,10 +14,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
           node-version: 20
 
@@ -42,7 +42,13 @@ jobs:
 
     steps:
       - name: Merge pull request
-        run: gh pr merge "$PR_URL" --merge --match-head-commit "$HEAD_SHA"
+        # Retried because merging fails if another PR changes main at the same moment
+        run: |
+          for attempt in $(seq 5); do
+            gh pr merge "$PR_URL" --merge --match-head-commit "$HEAD_SHA" && exit 0
+            sleep $((attempt * 10 + RANDOM % 10))
+          done
+          exit 1
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}

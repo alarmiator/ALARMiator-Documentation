@@ -16,6 +16,11 @@ updates:
         update-types:
           - minor
           - patch
+      # Groups only cover version updates unless stated otherwise
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
 
   # Not auto-merged: GITHUB_TOKEN may not merge changes to workflow files
   - package-ecosystem: github-actions
