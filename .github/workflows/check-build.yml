@@ -26,3 +26,27 @@ jobs:
 
       - name: Validate Docusaurus Build
         run: npm run build
+
+  dependabot-merge:
+    needs: build-check
+    if: >-
+      github.event.pull_request.user.login == 'dependabot[bot]' &&
+      !startsWith(github.head_ref, 'dependabot/github_actions/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Merge pull request
+        run: gh pr merge "$PR_URL" --merge --match-head-commit "$HEAD_SHA"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+
+      # Merges made with GITHUB_TOKEN do not trigger push workflows
+      - name: Start deployment
+        run: gh workflow run docusaurus-deploy.yml --ref main --repo "$GITHUB_REPOSITORY"
