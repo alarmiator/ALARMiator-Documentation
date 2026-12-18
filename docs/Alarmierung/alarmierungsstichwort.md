@@ -5,27 +5,13 @@ slug: /alarmierungsstichwort
 
 # Alarmierungsstichwort
 
-Dieses Widget zeigt das Alarmierungsstichwort des Einsatzes an.
-
+Dieses Widget zeigt das Stichwort des Einsatzes an.
 
 ![](/img/image-37-1024x134.png)
 
+## Auf das Wallboard holen
 
-
-Damit Du dieses Widget nutzen kannst, füge folgenden Code-Block in die Alarm-Konfiguration Deines Wallboardprofiles ein:
-
-
-
-```
-    {
-        "cols": 4,
-        "rows": 1,
-        "y": 0,
-        "x": 0,
-        "type": "operation-keyword"
-    }
-```
-
-
-
-In unserem Beispiel wird das Widget mit einer Breite von vier Spalten (cols) und einer Höhe von 1 Zeile (rows) dargestellt. Die Position liegt hier ab Spalte 0 (y) und Zeile 0 (x).
+1. Öffne den [Wallboard-Builder](wallboard-builder) und schalte oben mit **Aktueller Modus** auf **alarm**.
+2. Klicke auf **Widget hinzufügen**, wähle **Alarmierungsstichwort** und dann **Zum Wallboard hinzufügen**.
+3. Ziehe das Widget an die gewünschte Stelle und in die gewünschte Größe.
+4. Klicke oben auf das Speichern-Symbol.

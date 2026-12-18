@@ -9,6 +9,12 @@ Damit Dein ALARMiator Server aus dem öffentlichen Internet erreichbar ist, muss
 
 
 
+## VPS (empfohlen)
+
+Besitzt du eine Domain, legst du bei deinem Domain-Anbieter einen sogenannten **A-Eintrag** an, der auf die IP-Adresse deiner VPS zeigt, zum Beispiel für `alarm.feuerwehr-musterstadt.de`. Mehr ist nicht nötig.
+
+Die folgenden Abschnitte brauchst du nur, wenn dein Server bei euch hinter einem Router steht.
+
 ## AVM FritzBox
 
 

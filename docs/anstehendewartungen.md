@@ -5,27 +5,22 @@ slug: /anstehendewartungen
 
 # Anstehende Wartungen
 
-Dieses Widget listet alle anstehenden Wartungen auf Deinem Wallboard auf.
-
+Dieses Widget listet anstehende Wartungen auf.
 
 ![](/img/Bildschirmfoto-2021-11-14-um-20.15.13.png)
 
+## Auf das Wallboard holen
 
+1. Öffne den [Wallboard-Builder](wallboard-builder) und schalte oben mit **Aktueller Modus** auf **idle** (Bereitschaft).
+2. Klicke auf **Widget hinzufügen**, wähle **Anstehende Wartungen** und dann **Zum Wallboard hinzufügen**.
+3. Ziehe das Widget an die gewünschte Stelle und in die gewünschte Größe.
+4. Klicke oben auf das Speichern-Symbol.
 
-Damit Du das Widget auf Deinem Wallboard verwenden kannst, füge folgenden Code-Block in die Idle-Konfiguration Deines Wallboardprofiles ein:
+## Einstellungen
 
+Mit dem Stift am Widget stellst du Folgendes ein:
 
-
-```
-{
-        "cols": 2,
-        "rows": 2,
-        "y": 2,
-        "x": 2,
-        "type": "assets-maintenance"
-    },
-```
-
-
-
-In unserem Beispiel wird das Widget mit einer Breite von 2 Spalten und einer Höhe von 2 Zeilen angezeigt. Die Anzeige erfolgt ab der dritten Spalte und der dritten Spalte. Weitere Konfigurationsoptionen sind nicht nötig.
+| Einstellung | Wirkung |
+| --- | --- |
+| **Schriftgröße Spaltenüberschrift** | Größe der Überschriften |
+| **Schriftgröße Listeneinträge** | Größe der Einträge |

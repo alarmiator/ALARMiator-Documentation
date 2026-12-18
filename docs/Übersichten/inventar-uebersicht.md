@@ -9,4 +9,4 @@ Unter **Inventar → Geräte** findest du eine Übersicht deiner Inventargegenst
 
 ![Inventargegenstände](/img/ui/inventar/geraete-liste.png)
 
-Weitere Bereiche im Menü **Inventar** sind Inventargruppen, Lager, Lieferanten, Bestellungen und Wareneingänge.
+Weitere Bereiche im Menü **Inventar** sind Inventargruppen, Lager, Lieferanten, Bestellungen, Wareneingänge, Hydranten und die Eigenschaften.

@@ -5,27 +5,21 @@ slug: /karteeinsatzstelle
 
 # Karte Einsatzstelle
 
-Dieses Widget zeigt eine Karte des Einsatzortes an.
-
+Dieses Widget zeigt den Einsatzort auf einer Karte.
 
 ![](/img/image-40.png)
 
+## Auf das Wallboard holen
 
+1. Öffne den [Wallboard-Builder](wallboard-builder) und schalte oben mit **Aktueller Modus** auf **alarm**.
+2. Klicke auf **Widget hinzufügen**, wähle **Karte Einsatzstelle** und dann **Zum Wallboard hinzufügen**.
+3. Ziehe das Widget an die gewünschte Stelle und in die gewünschte Größe.
+4. Klicke oben auf das Speichern-Symbol.
 
-Damit Du dieses Widget nutzen kannst, füge folgenden Code-Block in die Alarm-Konfiguration Deines Wallboardprofiles ein:
+## Einstellungen
 
+Mit dem Stift am Widget stellst du Folgendes ein:
 
-
-```
-    {
-        "cols": 2,
-        "rows": 2,
-        "y": 3,
-        "x": 3,
-        "type": "operation-map"
-    }
-```
-
-
-
-In unserem Beispiel wird das Widget mit einer Breite von zwei Spalten (cols) und einer Höhe von zwei Zeilen (rows) dargestellt. Die Position liegt hier ab Spalte 3 (y) und Zeile 3 (x).
+| Einstellung | Wirkung |
+| --- | --- |
+| **Zoom** | wie nah die Karte an den Einsatzort heranrückt |

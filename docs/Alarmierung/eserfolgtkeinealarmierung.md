@@ -60,8 +60,8 @@ Von Zeit zu Zeit ändern manche Leitstellenbereiche die Datenstruktur der gelief
 
 
 
-### Dein Mitglied hat die Alarmierung für eine Gruppe ausgeschalten
+### Dein Mitglied hat die Alarmierung für eine Gruppe ausgeschaltet
 
 
 
-Jedes Mitglied hat die Möglichkeit über seine Startseite eine Alarmierungsgruppe zu deaktivieren. Die Startseite ist die erste Seite nach dem Login am Web-UI (Bereich **Meine Alarmierung**) und kann auch am Handy unter Profile (3 Personen oben rechts) gefunden werden.
+Jedes Mitglied hat die Möglichkeit über seine Startseite eine Alarmierungsgruppe zu deaktivieren. Die Startseite ist die erste Seite nach dem Login in der Weboberfläche (Bereich **Meine Alarmierung**).

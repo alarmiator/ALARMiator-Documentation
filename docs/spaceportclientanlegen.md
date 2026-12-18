@@ -37,8 +37,21 @@ unzip ALARMiator-Spaceport-2.0.2-stable.zip
 
 
 
-1. [Aktualisieren der Systempakete](installation-des-servers-via-docker-compose)
-2. [NodeJs Installieren](installation-des-servers-via-docker-compose)
+Aktualisiere zuerst die Systempakete:
+
+```
+sudo apt-get update && sudo apt-get upgrade
+```
+
+Installiere dann Node.js:
+
+```
+curl -sL https://deb.nodesource.com/setup_24.x | sudo bash -
+```
+
+```
+sudo apt-get install -y nodejs
+```
 
 
 
@@ -52,9 +65,6 @@ npm i
 
 
 
-```
-npm install uuid
-```
 
 
 

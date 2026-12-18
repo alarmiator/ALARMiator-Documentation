@@ -3,60 +3,15 @@ title: "aktuelles Wetter"
 slug: /aktuelleswetter
 ---
 
-# aktuelles Wetter
+# Aktuelles Wetter
 
-Dieses Widget zeigt Dir grundlegende Wetterdaten auf Deinem Wallboard an. Die Daten werden vom DWD bezogen. Das Widget lädt die Wetterdaten für die Geoposition (Latitude, Longitude) des Standortes, dem Dein Wallboard zugeordnet ist.
-
-
-
-Angezeigt werden die aktuelle Temperatur, die Windgeschwindigkeit, die Geschwindigkeit von Windböen sowie die Wolkendichte in Prozent.
-
+Dieses Widget zeigt Temperatur, Wind, Windböen und Bewölkung. Die Daten kommen vom DWD und gelten für den Standort, der im Wallboardprofil gewählt ist.
 
 ![](/img/Bildschirmfoto-2021-11-14-um-19.49.09.png)
 
+## Auf das Wallboard holen
 
-
-Damit Du das Widget in Deinem Wallboard verwenden kannst, trage einen Block in die Idle-Konfiguration Deines Wallboardprofiles ein:
-
-
-
-```
-{
-        "cols": 2,
-        "rows": 2,
-        "y": 0,
-        "x": 0,
-        "type": "weather"
-    },
-```
-
-
-
-In diesem Beispiel wird das Wetter-Widget mit einer Breite von 2 Spalten (cols) und einer Höhe von 2 Zeilen (rows) dargestellt. Das Widget wird in diesem Fall links oben angezeigt (x - 0, y - 0). Weitere Konfigurationswerte sind nicht nötig.
-
-
-
-### Aktuelle Änderungen (nur im dev Branch nicht im Realease)
-
-
-
-Es gibt nun die Möglichkeit Parameter mitzugeben:
-
-
-
-
-|  |  |
-| --- | --- |
-| `"darkmode": true` | sorgt für minimaleres Design des Widgets (abhängig von Sekundärfarbe) |
-
-
-
-![](/img/Bildschirmfoto-2022-05-17-um-12.10.33.png)
-
-default
-
-
-
-![](/img/Bildschirmfoto-2022-05-17-um-12.28.37.png)
-
-darkmode
+1. Öffne den [Wallboard-Builder](wallboard-builder) und schalte oben mit **Aktueller Modus** auf **idle** (Bereitschaft).
+2. Klicke auf **Widget hinzufügen**, wähle **Wetter** und dann **Zum Wallboard hinzufügen**.
+3. Ziehe das Widget an die gewünschte Stelle und in die gewünschte Größe.
+4. Klicke oben auf das Speichern-Symbol.

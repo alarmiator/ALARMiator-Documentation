@@ -21,7 +21,7 @@ Während des ersten Starts der App erscheint ein Pop-Up Fenster, in dem das Smar
 
 
 
-Innerhalb der App kann ein Anwender dann im Bereich "Einstellungen" die Lautlos-Durchbrechung später zusätzlich ein-/ausschalten.
+In der App kannst du das später unter den Einstellungen mit **Auch im Lautlos-Modus** ein- und ausschalten.
 
 
 

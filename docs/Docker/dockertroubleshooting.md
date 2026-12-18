@@ -58,7 +58,7 @@ Um Ordner aus einem Container in dein Lokales Filesystem zu kopieren kann folgen
 
 
 ```
-docker cp container_id:alarmiatorserver/logs ./alarmiator_logs_export
+docker cp container_id:/alarmiatorserver/logs ./alarmiator_logs_export
 ```
 
 
@@ -105,12 +105,10 @@ Wenn du Sie wieder im Hintergrund starten möchtest, damit Sie dauerhaft laufen 
 
 
 
-Du kannst auch bei einem bereits laufendem Setup dich im Nachhinein noch "hinzuschalten" mit folgendem Befehl:
-
-
+Bei einem bereits laufenden Setup kannst du die Ausgaben auch nachträglich ansehen:
 
 ```
-docker compose events
+docker compose logs -f alarmiator_service
 ```
 
 
