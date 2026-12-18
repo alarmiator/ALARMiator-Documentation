@@ -14,10 +14,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
           node-version: 20
 
@@ -26,3 +26,33 @@ jobs:
 
       - name: Validate Docusaurus Build
         run: npm run build
+
+  dependabot-merge:
+    needs: build-check
+    if: >-
+      github.event.pull_request.user.login == 'dependabot[bot]' &&
+      !startsWith(github.head_ref, 'dependabot/github_actions/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: Merge pull request
+        # Retried because merging fails if another PR changes main at the same moment
+        run: |
+          for attempt in $(seq 5); do
+            gh pr merge "$PR_URL" --merge --match-head-commit "$HEAD_SHA" && exit 0
+            sleep $((attempt * 10 + RANDOM % 10))
+          done
+          exit 1
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+
+      # Merges made with GITHUB_TOKEN do not trigger push workflows
+      - name: Start deployment
+        run: gh workflow run docusaurus-deploy.yml --ref main --repo "$GITHUB_REPOSITORY"
