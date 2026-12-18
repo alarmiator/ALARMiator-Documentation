@@ -7,210 +7,78 @@ slug: /docs-mobile/android-guide-fuer-benutzer
 
 ## Erster Login
 
+### Das brauchst du
 
+* die ALARMiator-App aus dem [Google Play Store](https://play.google.com/store/apps/details?id=de.alarmiator.android)
+* dein Blatt **Zugangsdaten** von deinem Admin
 
-### Voraussetzungen
+### Anmelden
 
+1. Öffne die App und tippe auf **Instanz hinzufügen**.
+2. Tippe auf **QR-Code scannen** und halte die Kamera auf den Code auf deinem Blatt. Ohne Kamera tippst du auf **Zugangsdaten eingeben** und trägst **Server**, **Benutzer** und **Passwort** selbst ein.
 
+   ![Mit deiner Organisation verbinden: QR-Code scannen oder Zugangsdaten eingeben](/img/ui/app/android-instanz-hinzufuegen.png)
 
-Um dich in deiner App anzumelden benötigst du die Login-Daten von deinem Admin.
+3. Nach der ersten Anmeldung mit dem Startpasswort musst du dein eigenes Passwort festlegen. Tippe danach auf **Speichern und weiter**. Hast du schon ein eigenes Passwort, meldest du dich einfach damit an.
 
+   ![Eigenes Passwort festlegen](/img/ui/app/android-eigenes-passwort.png)
 
+4. Fertig. Auf der letzten Seite kannst du gleich einen **Probealarm anfordern**.
 
-Hierzu gehören:
+   ![Du bist verbunden, mit Hinweis zur Akku-Optimierung und Probealarm](/img/ui/app/android-verbunden.png)
 
+Dein erstes Gerät ist sofort freigeschaltet. Meldest du später ein weiteres an, zeigt die App **Gerät wartet auf Freigabe**. Bis dein Admin es freigegeben hat, kommen dort keine Alarme an. Du bekommst eine Mitteilung, sobald es so weit ist.
 
+Bist du bei mehreren Organisationen, fügst du jede mit **Instanz hinzufügen** einzeln hinzu.
 
-* Server-Adresse
-* Benutzername
-* Passwort
+## Damit Alarme zuverlässig ankommen
 
+Die App prüft dein Handy und zeigt dir an, wenn etwas fehlt. Steht dort **Akku-Optimierung ist aktiv**, tippe auf **Ausnahme einrichten**. Sonst kann ein Alarm verspätet oder gar nicht ankommen. Ist alles in Ordnung, liest du **Alarmierung bereit**.
 
+## Töne einstellen
 
-Du musst außerdem die ALARMiator Mobile installiert haben. Falls sie noch nicht installiert ist findest du die aktuellste Version unter dem folgenden Link:
+In den Einstellungen der App findest du unter **Einsatzalarm**:
 
+* **Alarm-Töne selbst steuern**: Die App spielt den Alarm selbst ab.
+* **Auch bei Lautlos klingeln**: Der Alarm ist auch dann zu hören, wenn dein Handy stumm ist oder auf "Nicht stören" steht. Dafür muss der Schalter darüber an sein.
+* **Ton**, **Lautstärke** und **Klingeldauer**. Mit **Ton abspielen** hörst du dir das Ergebnis an.
 
+Unter **Bei Alarm** kannst du außerdem den Bildschirm einschalten und das Stichwort vorlesen lassen.
 
-https://alarmiator.de/download
-
-
-
-### Registrierung
-
-
-
-Öffne deine App und tippe oben rechts auf dieses Icon:
-
-
-![](/img/Bild1.png)
-
-
-
-Im nächsten Fenster tippst du oben auf folgendes Icon:
-
-
-![](/img/Bild2.png)
-
-
-
-Du solltest nun folgenden Bildschirm sehen können:
-
-
-
-![](/img/WhatsApp-Image-2021-12-20-at-15.02.25-13-edited.jpeg)
-
-Um dich einzuloggen kannst du deinen QR-Code scannen oder die Login-Daten manuell eingeben.
-
-
-
-**Wichtig**: Achte bitte genau darauf die Daten korrekt einzugeben, da es sonst zu Fehlermeldungen kommen kann.
-
-
-
-Im nächsten Schritt wirst du aufgefordert dein Passwort zu ändern, damit niemand außer dir dein Passwort kennt. Melde dich danach in der App mit deinem neuen Passwort an.
-
-
-
-![Benutzerprofil Bildschirm](/img/WhatsApp-Image-2021-12-20-at-15.02.25-11-528x1024.jpeg)
-
-Gehst du eine Seite zurück siehst du dein neu angemeldetes Benutzerprofil.
-
-
-
-## Akkuoptimierung ausstellen
-
-
-
-Tippe im Startbildschirm unten rechts auf Einstellungen. Dein Bildschirm sollte jetzt so ähnlich aussehen wie hier:
-
-
-
-![](/img/WhatsApp-Image-2021-12-20-at-15.02.25-6-527x1024.jpeg)
-
-Bitte deaktiviere die Akku-Optimierung für die ALARMiator Mobile App, denn nur so kann gewährleistet werden, dass dein Handy Alarmierungen ohne Verzögerungen empfängt. Tippe hierzu auf den Button „Öffne Akku Optimierung“.
-
-
-
-Es öffnet sich eine Liste mit deinen installierten Apps.
-
-
-
-Suche nach ALARMiator Mobile und deaktiviere die Optimierung.
-
-
-
-Nach dem erfolgreichen Deaktivieren sollte die Nachricht in der App oben am Bildschirm verschwunden sein.
-
-
-
-## Toneinstellungen anpassen
-
-
-
-![](/img/WhatsApp-Image-2021-12-20-at-15.02.25-8-528x1024.jpeg)
-
-Damit dein Handy auch bei Stummschaltung Alarmierungen an dich weitergibt, muss Kontrolle über Toneinstellungen wie hier im Bild aktiviert sein.
-
-
-
-Zusätzlich kann hier die Dauer des Klingeltons, der Klingelton selber und die Lautstärke eingestellt werden.
-
-
-
-Scrollst du nach unten kannst du außerdem entscheiden, ob dein Handy dir das Alarmstichwort vorliest und den Bilschirm aufweckt.
-
-
+![Einstellungen der App für die Alarmtöne](/img/ui/app/android-einstellungen-toene.png)
 
 ## Probealarm anfordern
 
+1. Tippe unter **Einsätze** oben rechts auf das Symbol für die Benutzerprofile und dann auf **Probealarm anfordern**.
+2. Wähle den Zeitpunkt und tippe unten auf **Probealarm anfordern**.
+3. Sperre dein Handy oder stelle es auf lautlos, so testest du unter echten Bedingungen.
 
+![Probealarm mit Auswahl des Zeitpunkts](/img/ui/app/android-probealarm.png)
 
-Um einen Probealarm anzufordern navigiere zu deinem Benutzerprofil
-
-
-
-![](/img/WhatsApp-Image-2021-12-20-at-15.02.25-11-528x1024.jpeg)
-
-Tippe hier auf Probealarm anfordern.
-
-
-
-Es öffnet sich ein neues Fenster.
-
-
-
-Im Fenster kannst du eine Alarmverzögerung einstellen, um etwa dein Handy zu sperren oder auf lautlos zu stellen bevor der Alarm kommt. So kannst du testen, ob alles ordnungsgemäß funktioniert.
-
-
-
-**Wichtig**: Sollte der Probealarm nicht funktionieren kann es sein, dass dein Handy noch nicht von deinem Administrator freigegeben wurde.
-
-
+Ein angeforderter Probealarm lässt sich nicht zurücknehmen. Kommt er nicht an, prüfe die Hinweise, die dir die App anzeigt, und ob dein Gerät freigegeben ist.
 
 ## Der Alarmierungsbildschirm
 
+Kommt ein Alarm, siehst du alle Informationen, die für dich bestimmt sind. Mit **Komme** oder **Komme Nicht** gibst du deine Rückmeldung.
 
+![Alarmbildschirm mit Einsatzdaten und den Knöpfen Komme und Komme Nicht](/img/ui/app/android-alarm.png)
 
-![](/img/Bild4-530x1024.jpg)
+Unten wechselst du zwischen den Ansichten:
 
-Ein Alarm sieht zum Beispiel so aus. Hier siehst du alle für dich relevanten Informationen.
+* **Alarm**: das Wichtigste zum Einsatz
+* **Infos**: weitere Angaben
+* **Map**: der Einsatzort auf der Karte
+* **Feedback**: wer kommt und wer nicht
+* **Status**: die Einsatzmittel
 
+## Einstellungen pro Organisation
 
+In deinen Benutzerprofilen öffnest du mit dem Zahnrad die **Instanz-Einstellungen**. Dort legst du fest:
 
-Um eine Rückmeldung zu senden kannst du auf „Komme“ oder „Komme nicht“ tippen. Diese Rückmeldung wird an den Server übermittelt und ist für deine Kollegen einsichtbar.
+* eine **Profilfarbe**, damit du Alarme auseinanderhalten kannst
+* eigene Alarmtöne für diese Organisation, auch je Gruppe
+* die **Zeitsteuerung**: von wann bis wann und an welchen Tagen du alarmiert wirst
 
+![Instanz-Einstellungen mit Profilfarbe, Tönen und Zeitsteuerung](/img/ui/app/android-instanz-einstellungen.png)
 
-
-Es gibt insgesamt 5 Unterseiten (auf dem Bild mit Nummer unten markiert):
-
-
-
-1. Das ist der Hauptbildschirm der Alarmierung oben zu sehen
-2. Hier siehst du eine Karte des Einsatzortes
-3. Hier findest du Informationen wie:
-   * Einsatznummer
-   * Alarmierte Schleifen
-   * Zeit des Alarmeingangs am Server
-   * Zeit des Alarmeingangs an deinem Handy
-4. Hier siehst du die Rückmeldungen deiner alarmierten Kollegen
-5. Hier findest du die zur Verfügung stehenden Einsatzmittel
-
-
-
-Über den Button oben rechts kannst du einen Navigation zum Einsatzort starten.
-
-
-
-## Individuelle Profileinstellungen
-
-
-
-Solltest du mehrere Profile in deiner App haben, kannst du für jedes Profil eigene Toneinstellungen und Farbeinstellungen vornehmen.
-
-
-
-Navigiere zu deinem Benutzerprofil
-
-
-
-![](/img/WhatsApp-Image-2021-12-20-at-15.02.25-11-528x1024.jpeg)
-
-Klicke auf das Männchen mit dem Zahnrad, um die Profileinstellungen aufzurufen
-
-
-
-![](/img/WhatsApp-Image-2021-12-20-at-15.02.25-2-edited.jpeg)
-
-Hier kannst du für dein Benutzerprofil noch einmal spezifische Toneinstellungen vornehmen.
-
-
-
-Diese Einstellungen überschreiben die globalen Einstellungen.
-
-
-
-In der Zeitsteuerung kann du einstellen, wann du alarmiert werden möchtest und wann nicht. Die Zeitsteuerung ist standardmäßig deaktiviert, sodass du alle Alarmierungen mitbekommst.
-
-
-
-Hast du mehrere Nutzerprofile kannst du eine Profilfarbe vergeben, so siehst du auf einem Blick welche Alarmierungen zu welchem Profil gehören.
+Mit **Abmelden und Profil entfernen** löschst du das Profil von diesem Gerät.

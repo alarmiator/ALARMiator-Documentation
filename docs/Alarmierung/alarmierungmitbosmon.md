@@ -5,7 +5,7 @@ slug: /alarmierung-mit-bosmon
 
 # Alarmierung mit BosMon
 
-BosMon ist eininnovativesProgramm zum Dekodieren von **ZVEI**, **FMS**und **Pocsag**Telegrammen. BosMon übernimmt also die Dekodierung der Alarmierungsdaten von Funkmeldern und kann diese dann an ALARMiator weiterreichen. ALARMiator nutzt die eingehenden Alarmierungsdaten, legt eine Alarmierung an und verarbeitet sie dann nach den konfigurierten Regeln.
+BosMon ist ein Programm zum Dekodieren von **ZVEI**, **FMS**- und **Pocsag**-Telegrammen. BosMon übernimmt also die Dekodierung der Alarmierungsdaten von Funkmeldern und kann diese dann an ALARMiator weiterreichen. ALARMiator nutzt die eingehenden Alarmierungsdaten, legt eine Alarmierung an und verarbeitet sie dann nach den konfigurierten Regeln.
 
 
 
@@ -21,7 +21,7 @@ ALARMiator bietet eine sog. REST-API, die es Drittanwendungen erlaubt Alarmierun
 
 
 
-Melde Dich mit einem Benutzer mit Administrations-Berechtigung an der ALARMiator Oberfläche an. Navigiere zu **Admin → API-Token** und klicke auf **+ Neu**. Klappe den Menübereich auf und klicke auf "**neu anlegen**".
+Melde Dich mit einem Benutzer mit Administrations-Berechtigung an der ALARMiator Oberfläche an. Navigiere zu **Admin → API-Token** und klicke auf **+ Neu**.
 
 
 ![API-Token](/img/ui/alarmierung/api-token-liste.png)
@@ -35,7 +35,7 @@ In dem nun dargestellten Formular vergibst Du eine sprechende **Beschreibung** f
 
 
 
-Nach dem speichern findest Du das neu erstelle Token in der Liste der API-Tokens. Über die Schaltfläche in der Zeile des Tokens kannst Du es kopieren, und zwar in die Zwischenablage Deines Browsers. des Tokens in die Zwischenablage Deines Browsers. Das Token benötigst Du für die folgende Konfiguration innerhalb BosMon.
+Nach dem speichern findest Du das neu erstelle Token in der Liste der API-Tokens. Über die Schaltfläche in der Zeile des Tokens kannst Du es kopieren. Das Token benötigst Du für die folgende Konfiguration innerhalb BosMon.
 
 
 

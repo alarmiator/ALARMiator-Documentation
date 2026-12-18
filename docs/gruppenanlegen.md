@@ -11,6 +11,8 @@ Navigiere zu **Stammdaten → Gruppen** und klicke auf **+ Neu**.
 
 Vergib einen **Gruppennamen** und ein **Kürzel** und wähle die **Organisation**. Mit **Gruppe kann alarmiert werden** legst du fest, ob die Gruppe in der Alarmierung verwendet werden kann. Unten kannst du der Gruppe direkt Mitglieder zuweisen.
 
+Schalte **In Statusverwaltung nutzbar** ein, wenn die Gruppe in der Statusverwaltung auftauchen soll.
+
 Über die Gruppen wird gesteuert, welches Mitglied welche Alarmierungen erhält. Dazu können Gruppen Mitgliedern auch später zugewiesen werden unter **Stammdaten → Mitglieder**.
 
 Gruppen gehören zu einer Organisation, sie können aber an alle Mitglieder organisationsunabhängig zugewiesen werden.

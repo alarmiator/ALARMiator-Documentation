@@ -12,164 +12,42 @@ Um den ALARMiator Server via Docker installieren zu können benötigst du natür
 
 
 
-Installiere Docker für dein Betriebssystem die Ubuntu Installationsanleitung ist unten nochmal auch hier dokumentiert:
+Wir empfehlen die Installation auf einer VPS mit **Debian**. Wie du sie einrichtest, steht unter [Server einrichten](installationraspberrypilinuxserver). Von einer Installation unter Windows raten wir ab.
 
+## Docker installieren
 
+Installiere Docker nach der offiziellen Anleitung von Docker. Dort sind die Befehle immer aktuell:
 
-* [Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
-* [Debian](https://docs.docker.com/engine/install/debian/)
-* [Windows](https://docs.docker.com/desktop/install/windows-install/)
+* [Docker unter Debian installieren](https://docs.docker.com/engine/install/debian/) (auch für einen Raspberry Pi mit 64-Bit-System)
 
-
-
-Wir empfehlen ganz klar ***keine*** Installation auf Windows und die hier angegeben Installationsbefehle funktionieren auf jeden Fall unter Linux. Für Windows müssen Sie manchmal abgeändert werden.
-
-
-
-Wir empfehlen die Installation auf Linux Servern oder Raspberry Pi's welche auch Linux als Betriebssystem nutzen. Diese sind am zuverlässigsten für Webserver.
-
-
-
-### Installationsanleitung für Linux
-
-
-
-Für Raspberry Pi's folgt den Schritten für eine Debian Installation, diese funktioniert für Pi's, während die Ubuntu Installation nicht funktioniert.
-
-
-
-Hier sind die nötigen Befele, welche du nacheinander in dein Terminal kopieren kannst:
-
-
+Teste danach, ob Docker richtig installiert ist. Der Befehl startet einen kleinen Container, der eine kurze Nachricht ausgibt:
 
 ```
- sudo apt-get update
+sudo docker run hello-world
 ```
 
-
-
-```
- sudo apt-get install \
-    ca-certificates \
-    curl \
-    gnupg \
-    lsb-release
-```
-
-
-
-Wähle hier jeweils Debian/Raspberry Pi oder Ubtunu aus!
-
-
-
-### Für Raspberry Pi und Debian:
-
-
+Damit du Docker ohne `sudo` verwenden kannst, nimm deinen Benutzer in die Gruppe `docker` auf. Beachte: Mitglieder dieser Gruppe haben faktisch `root`-Rechte auf dem Server.
 
 ```
-sudo mkdir -m 0755 -p /etc/apt/keyrings
-curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
-```
-
-
-
-```
-echo \
-  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/debian \
-  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list  /dev/null
-```
-
-
-
-### Für Ubuntu:
-
-
-
-```
-sudo mkdir -p /etc/apt/keyrings
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
-```
-
-
-
-```
-echo \
-  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
-  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list  /dev/null
-```
-
-
-
-### Ab hier wieder für beide Varianten gleich:
-
-
-
-```
-sudo apt-get update
-```
-
-
-
-```
-sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
-```
-
-
-
-Mit diesem Befehl kannst du testen, ob Docker ordentlich installiert ist. Das startet einen Container, welcher eine kurze Nachricht in dein Terminal schreibt und dann wieder verschwindet.
-
-
-
-```
- sudo docker run hello-world
-```
-
-
-
-Nun wollen wir Docker so konfigurieren, dass es auch ohne sudo läuft.
-
-
-
-```
- sudo groupadd docker
-```
-
-
-
-```
+sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
 
-
-
-Für Systeme die nicht Ubuntu oder Debian laufen haben muss noch folgendes gemacht werden : [Autostart einrichten](https://docs.docker.com/engine/install/linux-postinstall/#configure-docker-to-start-on-boot-with-systemd)
-
-
-
-Auf Ubuntu und Debian ist der Autostart bereits nach der Installation eingerichtet.   
-  
-Starte nun deinen Server neu mit diesem Befehl:
-
-
+Meldet `groupadd`, dass die Gruppe schon existiert, ist das in Ordnung. Starte den Server anschließend neu:
 
 ```
 sudo reboot now
 ```
 
-
-
-Du hast jetzt erfolgreich Docker installiert!
-
-
+<InfoBox type="info" title="Docker läuft nach einem Neustart nicht?">
+Unter Debian startet Docker normalerweise von selbst. Falls nicht, prüfe mit `systemctl is-enabled docker`, ob der Autostart eingerichtet ist, und aktiviere ihn mit `sudo systemctl enable --now docker`.
+</InfoBox>
 
 ### Anmerkung zu Windows
 
+ALARMiator läuft als Linux-Container. Unter Windows brauchst du dafür Docker Desktop mit **WSL 2** (Windows-Subsystem für Linux) und **Linux-Containern**. Wie du das einrichtest, steht in der [Anleitung von Docker](https://docs.docker.com/desktop/install/windows-install/).
 
-
-Unter Windows benötigen wir das WSL 2 Backend. Im verlinkten [Installationsguide](https://docs.docker.com/desktop/install/windows-install/) von Docker selbst gibt es die Möglichkeit der Installation um Linux Container ausführen zu können (wie unseren ALARMiator Container) oder eben Windows Container ausführen zu können. Wir benötigen das WSL (Windows Subsystem for Linux) Backend.
-
-
-
+## ALARMiator einrichten
 
 ### Anlegen eines Installationsordners
 
@@ -333,7 +211,9 @@ Da der interne Port 7880 auf den Host gemapped wird ist dieser jedoch auf einer 
 
 
 
-### Voraussetzungen – Portweiterleitung
+### Voraussetzungen – Ports
+
+Bei einer VPS reicht es, die Ports 80 und 443 in der Firewall freizugeben. Die folgende Portweiterleitung brauchst du nur, wenn der Server bei euch zu Hause oder im Gerätehaus steht.
 
 
 

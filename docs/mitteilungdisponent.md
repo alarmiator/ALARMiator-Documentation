@@ -5,27 +5,17 @@ slug: /mitteilungdisponent
 
 # Mitteilung Disponent
 
-Dieses Widget zeigt die Disponentenmitteilung an.
-
+Dieses Widget zeigt die Mitteilung der Leitstelle an.
 
 ![](/img/image-46.png)
 
+<InfoBox type="warning" title="Vertrauliche Informationen">
+Der Disponententext kann beliebige kritische Informationen beinhalten. Stelle sicher, dass dein Wallboard nicht von außen (Straße, Fenster) sichtbar ist, wenn du diese Funktion nutzt.
+</InfoBox>
 
+## Auf das Wallboard holen
 
-Damit Du dieses Widget nutzen kannst, füge folgenden Code-Block in die Alarm-Konfiguration Deines Wallboardprofiles ein:
-
-
-
-```
-    {
-        "cols": 2,
-        "rows": 2,
-        "y": 2,
-        "x": 0,
-        "type": "operation-message"
-    }
-```
-
-
-
-In unserem Beispiel wird das Widget mit einer Breite von 2 Spalten (cols) und einer Höhe von 2 Zeilen (rows) dargestellt. Die Position liegt hier ab Spalte 2 (y) und Zeile 0 (x).
+1. Öffne den [Wallboard-Builder](wallboard-builder) und schalte oben mit **Aktueller Modus** auf **alarm**.
+2. Klicke auf **Widget hinzufügen**, wähle **Alarmmitteilung** und dann **Zum Wallboard hinzufügen**.
+3. Ziehe das Widget an die gewünschte Stelle und in die gewünschte Größe.
+4. Klicke oben auf das Speichern-Symbol.

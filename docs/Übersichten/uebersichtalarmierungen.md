@@ -77,53 +77,27 @@ Wenn Schleife "12345" empfangen wird:
   → In Organisation "FFW Musterstadt"
 ```
 
-### 6. Endgeräte freischalten
+### 6. Endgeräte prüfen
 
-Neue Endgeräte müssen vom Administrator freigegeben werden, bevor sie Alarmierungen empfangen können.
+Das erste Gerät eines Mitglieds ist sofort aktiv. Meldet jemand ein weiteres Gerät an, musst du es freigeben.
 
 → [Endgeräte aktivieren](endgeraet-aktivieren)
 
-**Ablauf:**
-1. Mitglied meldet sich erstmalig in der App an
-2. Endgerät erscheint in der Endgeräte-Liste
-3. Administrator aktiviert das Endgerät
-4. Mitglied kann nun Alarmierungen empfangen
-
 ## 📥 Alarmquellen einrichten
 
-Wähle eine oder mehrere Alarmquellen:
+Leitstellen arbeiten mit unterschiedlichen Systemen. Wähle die Alarmquellen, die zu deiner Leitstelle und deiner Technik passen. Du kannst auch mehrere nutzen.
 
-### KatSys Cloud Connector (empfohlen)
-→ [KatSys Cloud Connector einrichten](katsyscloudconnector)
+| Alarmquelle | Wofür | Anleitung |
+| --- | --- | --- |
+| KatSys | Leitstellen, die über KatSys alarmieren | [KatSys Cloud Connector](katsyscloudconnector) |
+| Alamos FE2 | Alarme und Status aus FE2 über MQTT | Plugin **ALAMOS MQTT Connector** unter [Plugins](plugins) |
+| BosMon | Dekodierung von ZVEI, FMS und POCSAG | [Alarmierung mit BosMon](alarmierung-mit-bosmon) |
+| Pocsag FME/DME | Meldeempfänger an einer seriellen Schnittstelle | Plugin **Pocsag FME/DME Connector** unter [Plugins](plugins) |
+| Textnachrichten (Beta) | Freitext-Alarme, die per REST-API eingehen | Plugin **RegEx Text Parser** unter [Plugins](plugins) |
+| REST-API | Eigene Lösungen und andere Dienste | siehe unten |
+| Manuell | Ohne Leitstellenanbindung, bei Störungen, für Übungen | [Manuelle Alarmierung auslösen](manuellealarmierungauslsen) |
 
-**Vorteile:**
-- Direktanbindung an Leitstelle
-- Automatische Alarmübernahme
-- Statusmeldungen
-
-**Voraussetzungen:**
-- KatSys-Zugang (Master Token, Sub Token, PEM-Datei)
-- Freischaltung durch Leitstelle
-
-### BosMon
-→ [Alarmierung mit BosMon](alarmierung-mit-bosmon)
-
-**Vorteile:**
-- Dekodierung von ZVEI, FMS, POCSAG
-- Lokale Funkmelder-Anbindung
-
-**Voraussetzungen:**
-- Kostenpflichtige BosMon-Version
-- API-Token von ALARMiator
-
-### Manuelle Alarmierung
-→ [Manuelle Alarmierung auslösen](manuellealarmierungauslsen)
-
-**Anwendungsfälle:**
-- Keine Leitstellenanbindung
-- Werksfeuerwehren
-- Störung der Leitstellenanbindung
-- Tests und Übungen
+Wird dein System nicht direkt unterstützt, kannst du einen eigenen Vermittlungsdienst schreiben, der die Alarme deiner Quelle entgegennimmt und über die **REST-API** an ALARMiator übergibt. Dafür brauchst du das REST-API Plugin und ein API-Token.
 
 ## ✅ Installation testen
 

@@ -18,11 +18,11 @@ Für einen Notfallkontakt können folgende Daten erfasst werden
 
 | Feld | Beispiel |
 | --- | --- |
-| Name | Maxine Musterfrau |
-| Beziehung zum Mitglied (Auswahl) | Ehepartner/Lebensgefährte |
+| Name | Alex Muster |
+| Beziehung zum Mitglied (Auswahl) | passender Eintrag aus der Liste |
 | Mobiltelefon | +49 151 2345678 |
 | Telefon | +49 9151 123456 |
-| E-Mail-Adresse | maxine@musterfrau.de |
+| E-Mail-Adresse | alex.muster@example.org |
 | Bei Alarmierung informieren (ja/nein) | Ja |
 
 
@@ -32,4 +32,4 @@ Wird für den Notfallkontakt bei der Frage Information bei Alarmierung per Email
 
 
 
-Als Notfallkontakt trägt man klassischer Weise den Lebenspartner ein.
+Als Notfallkontakt trägt man üblicherweise eine nahestehende Person ein.

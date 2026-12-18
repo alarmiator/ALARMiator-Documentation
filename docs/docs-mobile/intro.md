@@ -6,24 +6,22 @@ Die ALARMiator Mobile App ist für **iOS** und **Android** verfügbar und ermög
 
 ## 📱 Download
 
-- **Android**: [Download APK](https://alarmiator.de/download)
-- **iOS**: [Download im App Store](https://alarmiator.de/download)
+- **Android**: [Im Google Play Store](https://play.google.com/store/apps/details?id=de.alarmiator.android)
+- **iOS**: [Im Apple App Store](https://apps.apple.com/de/app/alarmiator-mobile/id1532501247)
 
 ## 🚀 Schnellstart
 
 ### Voraussetzungen
 - ALARMiator Server ist eingerichtet und erreichbar
-- Login-Daten vom Administrator erhalten:
-  - Server-Adresse
-  - Benutzername
-  - Passwort
+- Dein Blatt **Zugangsdaten** vom Administrator (mit QR-Code)
 
 ### Erste Schritte
+
 1. **App installieren**
-2. **Einloggen** mit Server-Adresse und Zugangsdaten (oder QR-Code scannen)
-3. **Passwort ändern** bei erster Anmeldung
-4. **Berechtigungen erteilen** (Benachrichtigungen, Standort)
-5. **Einstellungen anpassen** (Klingelton, Lautstärke)
+2. **Instanz hinzufügen** und den QR-Code scannen
+3. **Eigenes Passwort festlegen**
+4. **Berechtigungen erteilen** und die Hinweise der App befolgen
+5. **Probealarm anfordern**
 
 ## 📖 Plattform-spezifische Anleitungen
 
@@ -56,7 +54,7 @@ Die ALARMiator Mobile App ist für **iOS** und **Android** verfügbar und ermög
 - Detaillierte Einsatzinformationen
 
 ### Rückmeldung senden
-- "Komme" / "Komme nicht"
+- "Komme" / "Komme Nicht"
 - Qualifikationen werden übermittelt
 - Echtzeit-Übersicht für alle Einsatzkräfte
 
@@ -79,11 +77,11 @@ Die ALARMiator Mobile App ist für **iOS** und **Android** verfügbar und ermög
 
 ### Akkuoptimierung (Android)
 **Muss deaktiviert werden**, um zuverlässig Alarme zu empfangen!
-→ Details im [Android Guide](android-guide-fuer-benutzer/#akkuoptimierung-ausstellen)
+→ Details im [Android Guide](android-guide-fuer-benutzer/#damit-alarme-zuverlässig-ankommen)
 
 ### Kritische Hinweise (iOS)
 **Muss aktiviert werden** für Lautlos-Durchbrechung!
-→ Details im [iOS Guide](ios-guide-fuer-benutzer/#lautlos-durchbrechen---kritische-hinweise-aktivieren)
+→ Details im [iOS Guide](ios-guide-fuer-benutzer/#damit-alarme-zuverlässig-ankommen)
 
 ### Toneinstellungen
 - Klingelton auswählen
@@ -102,11 +100,11 @@ Die ALARMiator Mobile App ist für **iOS** und **Android** verfügbar und ermög
 ### Alarm kommt nicht an
 1. **Akkuoptimierung** (Android) deaktiviert?
 2. **Kritische Hinweise** (iOS) aktiviert?
-3. **Endgerät freigegeben** vom Administrator?
+3. Zeigt die App **Gerät wartet auf Freigabe**? Dann muss dein Administrator es freigeben.
 4. **Internetverbindung** vorhanden?
 
 ### Probealarm funktioniert nicht
-- Endgerät muss vom Administrator freigegeben sein
+- Ab dem zweiten Gerät muss der Administrator es freigeben
 - → [Endgeräte aktivieren](/docs/endgeraet-aktivieren)
 
 ### Weitere Hilfe

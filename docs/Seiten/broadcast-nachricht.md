@@ -5,7 +5,7 @@ slug: /broadcast-nachricht
 
 # Broadcast-Nachricht
 
-Unter **Admin → Broadcast-Nachricht** kannst du als Admin eine Benachrichtigung an deine Mitglieder schicken. Eine Broadcast Nachricht wird als Notification am Handy über die ALARMiator Mobile App auftauchen. Ähnlich wie eine Whatsapp Nachricht oder eine SMS.
+Unter **Admin → Broadcast-Nachricht** kannst du als Admin eine Benachrichtigung an deine Mitglieder schicken. Die Nachricht erscheint auf dem Handy als Benachrichtigung der ALARMiator App.
 
 ![Broadcast-Nachricht](/img/ui/admin/broadcast.png)
 

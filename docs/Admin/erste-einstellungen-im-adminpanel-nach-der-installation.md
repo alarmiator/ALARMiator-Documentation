@@ -33,10 +33,6 @@ Hier trägst du die Domain deines Servers ein, diese wird zum Beispiel beim Anme
 
 Gib bitte nur den Domainnamen ohne http:// oder https:// davor ein.
 
-### Automatische Updates via Github einrichten
-
-Dieses Feature ist nicht funktionsfähig!
-
 ### Zeilentrenner der ILS-Mitteilungen angeben
 
 ![ILS-Einstellungen](/img/ui/admin/server-ils.png)
@@ -46,8 +42,6 @@ Leitstellen verwenden in den Mitteilungstexten oft besondere Zeichen, anhand der
 ### Alarmierungs-Limits einstellen
 
 ![Alarmierungs-Limits](/img/ui/admin/server-limits.png)
-
-"Maximales Alter Alarmierung" ist noch nicht funktionsfähig!
 
 Es empfiehlt sich die Zeit bis zum Schließen auf zwischen 60-240 Minuten zu stellen. Nach dieser Zeit werden die Einsätze automatisch von den Endgeräten entfernt und die Wallboards gehen wieder in den Bereitschaftsmodus über.
 
@@ -71,4 +65,18 @@ Unter **Mitglieder-Avatar-Einstellungen** stellst du ein, wie groß das Profilbi
 
 ### Zeitraum für das Löschen der Logfiles einstellen
 
-Solltest du die Logs nach einem gewissen Zeitraum löschen wollen, kannst du unter **Logfiles-Einstellungen** angeben wie viele Tage die Logfiles aufgehoben werden sollen. Ist die Option nicht gesetzt, werden die Logfiles nicht gelöscht.
+Unter **Logfiles-Einstellungen** gibst du an, wie viele Tage die Logfiles aufgehoben werden. Höchstens 14 Tage sind möglich.
+
+### Über alte Einsätze entscheiden
+
+<InfoBox type="warning" title="Du brauchst ein Löschkonzept">
+Einsätze enthalten personenbezogene und oft sensible Daten. Die DSGVO verlangt, dass du sie nicht länger aufbewahrst als nötig. Lege deshalb fest, wie lange deine Organisation welche Daten braucht, wann sie pseudonymisiert und wann sie gelöscht werden, und halte das schriftlich fest. Stimme dich dazu mit eurer Datenschutzbeauftragten oder eurem Datenschutzbeauftragten ab.
+</InfoBox>
+
+Wie du ALARMiator entsprechend einstellst, erklären wir unter [Alte Einsätze pseudonymisieren und löschen](aufbewahrung-von-einsatzdaten).
+
+## Nächster Schritt
+
+<InfoBox type="warning" title="Nicht mit dem Superuser weiterarbeiten">
+Lege jetzt eigene Konten an: [Nutzer für die Administration erstellen](nutzer-fuer-die-administration).
+</InfoBox>

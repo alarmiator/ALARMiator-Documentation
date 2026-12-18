@@ -16,6 +16,8 @@ Navigiere zu **Stammdaten → Benutzer** und klicke auf **+ Neu**.
 
 ![Benutzerliste unter Stammdaten → Benutzer](/img/ui/stammdaten/benutzer-liste.png)
 
+Ein Gerät, das zu keiner einzelnen Person gehört (zum Beispiel das Tablet im Einsatzleitwagen), legst du nicht hier an, sondern unter **Stammdaten → Gerätebenutzer**.
+
 Wähle als erstes das **Mitglied** aus, für das Du einen Benutzer-Account erstellen möchtest. Es werden nur Mitglieder angezeigt, die noch keinen Login haben. Vergib dann einen **Benutzernamen**; er kann später nicht mehr geändert werden.
 
 ![Schritt Benutzer im Formular Neuen Benutzer anlegen](/img/ui/stammdaten/benutzer-anlegen-benutzer.png)
@@ -36,4 +38,4 @@ In der Liste kannst Du einen Benutzer bearbeiten, löschen und deaktivieren. Au�
 
 ![Aktionen eines Benutzers in der Liste](/img/ui/stammdaten/benutzer-aktionen.png)
 
-Ob die E-Mail erfolgreich versandt wurde, siehst Du unter **Admin → E-Mail-Warteschlange**.
+Ob die E-Mail erfolgreich versandt wurde, siehst Du unter **Admin → E-Mail-Warteschlange**. Diese Seite sehen nur Benutzer mit dem Recht **Administration**.

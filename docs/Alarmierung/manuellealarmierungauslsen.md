@@ -5,7 +5,7 @@ slug: /manuellealarmierungauslsen
 
 # Manuelle Alarmierung auslösen
 
-ALARMiator bietet ab der Version 1.3.0 die Möglichkeit, Alarmierungen auszulösen ohne eine externe Alarmierung durch eine Leitstelle. So eine manuelle Alarmierung macht z.B. in folgenden Szenarien Sinn:
+Mit ALARMiator kannst du Alarmierungen auszulösen ohne eine externe Alarmierung durch eine Leitstelle. So eine manuelle Alarmierung macht z.B. in folgenden Szenarien Sinn:
 
 
 
@@ -18,6 +18,12 @@ ALARMiator bietet ab der Version 1.3.0 die Möglichkeit, Alarmierungen auszulös
 Zum Auslösen einer manuellen Alarmierung navigiere innerhalb des Web-Frontends zu **Einsatz → Einsätze** und klicke auf **+ Neu**.
 
 Nun erscheint ein Formular mit drei Schritten, das Dir eine schnelle und unkomplizierte Alarmauslösung gestattet. Wichtig: Beim Abschluss werden die ausgewählten Gruppen sofort alarmiert. Einen Einsatz, der bereits vorbei ist, erfasst Du ohne Alarmierung über die **Einsatznacherfassung**.
+
+Du kannst eine Alarmierung auch direkt aus der App auslösen, wenn du dafür das Recht hast. Mehr dazu unter [Alarm aus der App auslösen](docs-mobile/status-einsaetze-termine#alarm-aus-der-app-auslösen).
+
+<InfoBox type="info" title="Benötigte Rechte">
+In der Weboberfläche brauchst du **Einsätze** und **Alarmierung**, jeweils mindestens **Lesen & Schreiben**. Für die App brauchst du **Alarmierung: Lesen, Schreiben & Löschen**.
+</InfoBox>
 
 ## Einsatz
 

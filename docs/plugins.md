@@ -45,4 +45,4 @@ Unter **Admin → Plugins** können einzelne Plugins aktiviert / deaktiviert und
 
 
 
-Dass jedermann ein eigenes neues Plugin entwickeln kann ist im Grundkonzept vorgesehen. Hierzu lohnt sich ein Blick in die Entwicklerdokumentation. So kann ALARMiator schnell und unkompliziert an neue Alarmquellen angebunden werden, oder auch Alarmierungen an weitere bisher nicht unterstützte Systeme angebunden werden.
+Dass jedermann ein eigenes neues Plugin entwickeln kann ist im Grundkonzept vorgesehen. So kann ALARMiator schnell und unkompliziert an neue Alarmquellen angebunden werden, oder auch Alarmierungen an weitere bisher nicht unterstützte Systeme angebunden werden.
