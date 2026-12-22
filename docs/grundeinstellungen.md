@@ -5,7 +5,7 @@ slug: /grundeinstellungen
 
 # Grundeinstellungen
 
-Hier legst Du grundlegende Einstellungen zu Deiner ALARMiator-Installation fest.
+Unter **Admin → Server-Konfiguration** legst Du grundlegende Einstellungen zu Deiner ALARMiator-Installation fest. Nach Änderungen klickst Du unten auf **Speichern**.
 
 
 
@@ -53,51 +53,21 @@ Damit Dein ALARMiator Server weiss, unter welcher Domain er aus dem öffentliche
 
 
 
-ALARMiator kann regelmässig auf neue Versionen prüfen. Damit die Prüfung durchgeführt werden kann, musst Du hier Deine Zugangsdaten für das GitHub-Repository hinterlegen.
+Die Felder **Github-Benutzername**, **Github-Passwort** und **Version** haben derzeit keine Funktion. Du kannst sie leer lassen. Über neue Versionen informiert dich das Plugin **Release-Radar** unter **Admin → Plugins**.
 
+### **Alarmierung nach wie viel Minuten automatisch archivieren**
 
+Nach dieser Zeit wird ein Einsatz archiviert und kann nicht mehr geöffnet werden. Bei 0 archivierst du von Hand.
 
-### **Github-Benutzername**
+## **Aufbewahrung von Einsatzdaten**
 
+Hier stellst du ein, ob und wann alte Einsätze pseudonymisiert und gelöscht werden. Wie das geht, steht unter [Alte Einsätze pseudonymisieren und löschen](aufbewahrung-von-einsatzdaten).
 
+## **SSL-Einstellungen**
 
-Dein Benutzername für das Github-Repository
+### **Pfad Speicherort SSL-Zertifikate**
 
-
-
-### **Github-Passwort**
-
-
-
-Dein Passwort für das GitHub-Repository
-
-
-
-### **Version**
-
-
-
-Wähle hier, um was für ein System es sich bei Deiner Installation handelt. Abhängig von Deiner Auswahl werden dann nur stabile Release-Versionen geprüft, Beta-Versionen oder der jeweils aktuellste Entwicklungsstand.
-
-
-
-Für aktiv genutzte Systeme sollte "Produktivsystene" genutzt werden, diese sind am besten getestet.
-
-
-
-
-## **Weboberfläche**
-
-
-
-### **Datenschutzeinstellungen**
-
-
-
-Wähle hier, ob die Weboberfläche unverschlüsselt (http), verschlüsselt und unverschlüsselt oder nur verschlüsselt abgerufen werden kann.
-
-
-
+Hier legst Du das Verzeichnis fest, in dem ALARMiator nach den zu verwendenden SSL-Zertifikaten sucht.
 
 ## **ILS-Einstellungen**
 
@@ -120,7 +90,7 @@ Leitstellen verwenden in den Mitteilungstexten oft besondere Zeichen, anhand der
 
 
 
-Trage hier die Zeit in Minuten ein, die eine eingehende Alarmierung alt sein darf. Alarmierungen, deren Alarmierungszeit um diese Minuten älter ist, werden nicht mehr an ausgehende Alarmwege weitergereicht.
+Dieses Feld hat derzeit noch keine Funktion.
 
 
 
@@ -170,12 +140,11 @@ Anzahl in Tagen in der Zukunft, für die auslaufende G26.3 überprüft werden. D
 
 ## Mitglieder-Avatar-Einstellungen
 
+Hier wählst Du die maximale Breite und Höhe eines Mitgliederbildes. Wird ein größeres Bild ausgewählt, wird dies automatisch runter skaliert.
 
+## Organisations-Avatar-Einstellungen
 
-Hier wählst du die maximale Größe eines Organisationswappens. Wird ein größeres Bild ausgewählt, wird dies automatisch runter skaliert.
-
-
-
+Hier wählst Du die maximale Breite und Höhe eines Organisationswappens. Wird ein größeres Bild ausgewählt, wird dies automatisch runter skaliert.
 
 ## Logfiles-Einstellungen
 
@@ -185,4 +154,4 @@ Hier wählst du die maximale Größe eines Organisationswappens. Wird ein größ
 
 
 
-Falls diese Einstellung gesetzt ist, werden Logfiles, die älter als die angegebene Anzahl Tage sind, von einem nächtlichen Cronjob aufgeräumt / gelöscht.
+Logfiles, die älter als die angegebene Anzahl Tage sind, werden nachts gelöscht. Höchstens sind 14 Tage möglich.

@@ -8,7 +8,7 @@ import DockerCompose from '../../docker-examples/dockercompose.mdx';
 
 # Von Nativer Installation zu Docker Compose migrieren
 
-Eine Installation mit Docker Compose bringt für dich als Administrator einige Vorteile bezüglich des Installationsaufwands und des Aufwands den es benötigt den Server upzudaten. Deshalb empfehlen wir ein natives Setup zu Docker Compose zu migrieren.
+Eine Installation mit Docker Compose bringt für dich als Administrator einige Vorteile bezüglich des Installationsaufwands und des Aufwands den es benötigt den Server upzudaten. Unterstützt wird nur noch die Installation mit Docker Compose. Deshalb solltest du ein natives Setup umziehen.
 
 
 
@@ -16,19 +16,11 @@ Im folgenden werden die nötigen Schritte beschrieben die dafür notwenig sind.
 
 
 
-## Natives Setup Updaten
-
-
-
-Um später dein Backup problemlos einzuspielen update zuerst deinen nativen Server. Starte diesen nach dem Update und führe danach einen Neustart über das Adminpanel aus, um den neuen Datenbankmodus zu starten, der mit dem neuen Release benutzt wird, um den Server zu beschleunigen.
-
-
-
 ## Docker installieren
 
 
 
-Solltest du Docker noch nicht installiert haben kannst du im Guide zur [Installation des Servers mit Docker Compose](installation-des-servers-via-docker-compose) nachschauen wie das geht. Relevant sind Schritte 1 bis einschließlich 4. Folge nach dem Installieren von Docker wieder diesem Guide, um die Migration durchzuführen.
+Solltest du Docker noch nicht installiert haben kannst du im Guide zur [Installation des Servers mit Docker Compose](installation-des-servers-via-docker-compose) nachschauen wie das geht. Relevant ist der Abschnitt **Docker installieren**. Folge nach dem Installieren von Docker wieder diesem Guide, um die Migration durchzuführen.
 
 
 
@@ -44,7 +36,7 @@ Hast du kein Backup wirst du danach einen frischen Server haben.
 
 
 
-Ein Backup kannst du im Admin UI erstellen unter dem Reiter "Backup & Restore". Lade es dir danach herunter und lege es irgendwo sicher ab.
+Ein Backup kannst du in der Weboberfläche unter **Admin → Backup-Dateien** erstellen. Lade es dir danach herunter und lege es irgendwo sicher ab.
 
 
 
@@ -52,12 +44,12 @@ Ein Backup kannst du im Admin UI erstellen unter dem Reiter "Backup & Restore". 
 
 
 
-Du solltest auf deinem Server einen Ordner "alarmiatorserver" oder ähnliches eingerichtet haben, in dem alle Dateien für die Native Installation liegen. Wir empfehlen dir im Home Verzeichnis einen neuen Ordner anzulegen:
+Du solltest auf deinem Server einen Ordner "alarmiatorserver" oder ähnliches eingerichtet haben, in dem alle Dateien für die Native Installation liegen. Das neue Setup soll am Ende ebenfalls im Ordner `alarmiatorserver` liegen. Solange der native Server noch läuft, bereitest du es in einem vorläufigen Ordner vor:
 
 
 
 ```
-cd ~ && mkdir alarmiator-server && cd alarmiator-server
+cd ~ && mkdir alarmiatorserver-neu && cd alarmiatorserver-neu
 ```
 
 
@@ -176,7 +168,7 @@ So nun wollen wir noch den eigentlichen nativen ALARMiator-Server stoppen. Navig
 
 
 ```
-cd ../alarmiatorserver && ls
+cd ~/alarmiatorserver && ls
 ```
 
 
@@ -186,21 +178,23 @@ Du solltest nun alle Ordner und Dateien des letzten Releases sehen. Gebe hier fo
 
 
 ```
-pm2 delete 0
+pm2 status
+pm2 delete Nummer
 ```
 
 
 
-Das löscht den alten Server aus der pm2 Startup Liste.
+Ersetze dabei **Nummer** durch die Nummer (id), die `pm2 status` für ALARMiator anzeigt. Führe danach `pm2 save` aus, damit der alte Server nicht wieder mitstartet.
 
 
 
-Navigieren wir nun wieder in den Ordner für das neue Setup:
-
-
+Nun bekommt der alte Ordner einen anderen Namen und das neue Setup den gewohnten Namen `alarmiatorserver`. Führe das erst aus, **nachdem** der native Server gestoppt ist. Heißt dein alter Ordner anders, lass den ersten `mv`-Befehl weg.
 
 ```
-cd ../alarmiator-server
+cd ~
+mv alarmiatorserver alarmiatorserver-nativ
+mv alarmiatorserver-neu alarmiatorserver
+cd alarmiatorserver
 ```
 
 
@@ -426,7 +420,7 @@ Logge dich auf deiner frischen ALARMiator Instanz ein mit dem Standardlogin:
 
 
 
-Navigiere zum Reiter "Backup & Restore" und lade dein zuvor erstelltes Backup Hoch. Klicke danach auf den "Wiederherstellen" Button.
+Lade unter **Admin → Backup-Dateien** dein Backup mit **Backup hochladen** hoch. Öffne danach **Admin → System**, wähle es im Bereich **Backup wiederherstellen** aus und klicke auf **Wiederherstellen**. Das darf nur der Superuser.
 
 
 
@@ -443,22 +437,16 @@ Sollte er nach dem Laden des Backups noch nicht wieder auf dem alten Stand sein 
 
 
 Du solltest natürlich erstmal den aktuell eingerichteten Server testen bevor du die alte Installation von deinem Server löscht.   
-Du musst lediglich den alarmiatorserver Ordner löschen.
-
-
+Du musst lediglich den Ordner der alten Installation löschen.
 
 ```
 cd ~ && ls
 ```
 
-
-
-Du solltest jetzt zwei Ordner sehen "alarmiatorserver" und "alarmiator-server". Wenn du unseren Guides gefolgt bist musst du "alarmiatorserver" löschen:
-
-
+Du solltest die Ordner `alarmiatorserver` (neues Setup, **nicht löschen**) und `alarmiatorserver-nativ` (alte Installation) sehen. Lösche nur den alten:
 
 ```
-rm -rf alarmiatorserver
+rm -rf alarmiatorserver-nativ
 ```
 
 

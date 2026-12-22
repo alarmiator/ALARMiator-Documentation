@@ -5,59 +5,38 @@ slug: /hydranten-eintragen
 
 # Hydranten eintragen
 
-Du kannst einen Hydranten wie folgt aus der ALARMiator Mobile App eintragen:
+Mit der ALARMiator App kannst du Hydranten in [OpenStreetMap](https://www.openstreetmap.org) eintragen. Dafür brauchst du einen eigenen OpenStreetMap-Account.
 
+## Hydrantenkarte öffnen
 
+Tippe unten rechts auf **Menü** und dann auf **Hydrantenkarte**.
 
-Navigiere unten rechts zum Menü und klicke auf Hydrantenkarte
+![Menü der App mit dem Eintrag Hydrantenkarte](/img/ui/app/android-hydrant-menue.png)
 
+Auf der Karte siehst du die bereits eingetragenen Hydranten in deiner Umgebung.
 
-![](/img/Screenshot_20220822-135617-1-512x1024.jpg)
+![Hydrantenkarte mit vorhandenen Hydranten](/img/ui/app/android-hydrant-karte.png)
 
+## Bei OpenStreetMap anmelden
 
+Solange du nicht angemeldet bist, ist **Hydrant hinzufügen** ausgegraut. Tippe oben rechts auf das Personen-Symbol. Melde dich mit **Login** an oder erstelle zuerst über **Registrierung** einen Account.
 
-In der Hydrantenkarte angekommen musst du dich erst mit einem OSM Account einloggen, da wir die Hydranten in Open Street Map eintragen wollen. Klicke dazu auf das Männchen.
+![OSM Account Manager mit Registrierung und Login](/img/ui/app/android-hydrant-osm-login.png)
 
+## Standort festlegen
 
-![](/img/Screenshot_20220822-135843-512x1024.jpg)
+1. Tippe auf der Karte auf **Hydrant hinzufügen**. An deinem Standort erscheint eine Markierung.
+2. Steht der Hydrant woanders, halte die Markierung gedrückt und ziehe sie an die richtige Stelle.
+3. Tippe auf **Nächster Schritt**.
 
+![Markierung für den neuen Hydranten auf der Karte](/img/ui/app/android-hydrant-marker.png)
 
+## Angaben eintragen
 
-Registriere dich oder logge dich ein.
+Wähle den **Hydrantentyp** und, wenn du sie kennst, die **Hydrantenposition** und den **Durchmesser**. Nur der Hydrantentyp ist ein Pflichtfeld. Tippe dann auf **Hydrant eintragen**.
 
+![Formular für einen neuen Hydranten](/img/ui/app/android-hydrant-formular.png)
 
-![](/img/Screenshot_20220823-040239-512x1024.jpg)
-
-
-
-Jetzt kannst du mit deinem Account neue Hydranten eintragen.
-
-
-
-Klicke auf Hydrant eintragen in der Kartenansicht.
-
-
-
-Um den Marker von deinem Standpunkt zu versetzen, musst du diesen lange gedrückt halten und dann zum gewünschten Ort ziehen.
-
-
-
-Wenn du zufrieden bist drücke auf nächster Schritt:
-
-
-![](/img/Screenshot_20220822-140705-512x1024.jpg)
-
-
-
-Gebe nun die Daten zum Hydranten ein und drücke auf Hydrant eintragen.
-
-
-
-Hinweis: Pflichtfeld ist nur der Hydrantentyp die anderen Felder sind optional anzugeben.
-
-
-![](/img/Screenshot_20220822-140720-512x1024.jpg)
-
-
-
-Du hast nun einen neuen Hydranten eingetragen. Bis Open Street Map (unser Kartenprovider) diesen anzeigt kann es bis zu einer Woche dauern. Trage deshalb den Hydranten nicht mehrmals ein.
+<InfoBox type="info" title="Nicht mehrmals eintragen">
+Es kann bis zu einer Woche dauern, bis ein neuer Hydrant auf der Karte erscheint. Trage ihn deshalb nur einmal ein.
+</InfoBox>

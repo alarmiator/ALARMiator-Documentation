@@ -9,9 +9,9 @@ Diese Anleitung führt dich Schritt für Schritt durch die Einrichtung deines AL
 
 <InfoBox type="info" title="Was du brauchst">
 Bevor du startest, stelle sicher dass du:
-- Ein Raspberry Pi 4 oder 5 oder ein Linux-Server steht zur Verfügung. Eine angemietete VPS ist auch eine sehr gute Option.
+- Eine gemietete VPS (empfohlen) oder ein eigener Linux-Server zur Verfügung steht
 - Eine **stabile Internetverbindung** verfügbar ist
-- Grundkenntnisse in **SSH und Linux** mitbringst (hilfreich, aber nicht zwingend)
+- Grundkenntnisse in **SSH und Linux** mitbringst
 
 → [Detaillierte Systemanforderungen](/docs/systemanforderungen)
 </InfoBox>
@@ -19,25 +19,17 @@ Bevor du startest, stelle sicher dass du:
 ## 🎯 Installationsschritte
 
 <StepByStep>
-  <Step title="Hardware vorbereiten">
-    - [Raspberry Pi / Linux Server einrichten](/docs/installationraspberrypilinuxserver)
-    - Betriebssystem installieren
-    - Netzwerkverbindung herstellen
+  <Step title="Server vorbereiten">
+    - [VPS mieten und einrichten](/docs/installationraspberrypilinuxserver)
   </Step>
 
   <Step title="ALARMiator Server installieren">
     <DocCardGrid>
       <DocCard
-        title="Docker Compose (empfohlen)"
+        title="Docker Compose"
         description="Einfache Installation und Updates"
         to="/docs/installation-des-servers-via-docker-compose"
         icon="🐳"
-      />
-      <DocCard
-        title="Native Installation"
-        description="Nur für erfahrene Nutzer!"
-        to="/docs/installationalarmiator-servernativ"
-        icon="⚙️"
       />
     </DocCardGrid>
   </Step>
@@ -50,7 +42,8 @@ Bevor du startest, stelle sicher dass du:
 
   <Step title="Grundeinstellungen vornehmen">
     - [Erste Einstellungen nach Installation](erste-einstellungen-im-adminpanel-nach-der-installation)
-    - [Adminbenachrichtigungen konfigurieren](einstellungen-admin)
+    - [Nutzer für die Administration erstellen](nutzer-fuer-die-administration)
+    - [Adminbenachrichtigungen konfigurieren](erste-einstellungen-im-adminpanel-nach-der-installation#adminbenachrichtigungen-verteilen)
     - [Berechtigungsgruppen anlegen](/docs/berechtigungsgruppen-anlegen)
   </Step>
 

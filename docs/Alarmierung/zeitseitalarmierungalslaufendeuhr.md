@@ -5,27 +5,13 @@ slug: /zeitseitalarmierungalslaufendeuhr
 
 # Zeit seit Alarmierung als laufende Uhr
 
-Dieses Widget zeigt die Dauer des aktuellen Einsatzes an.
-
+Dieses Widget zeigt, wie lange der aktuelle Einsatz schon läuft.
 
 ![](/img/image-42.png)
 
+## Auf das Wallboard holen
 
-
-Damit Du dieses Widget nutzen kannst, füge folgenden Code-Block in die Alarm-Konfiguration Deines Wallboardprofiles ein:
-
-
-
-```
-    {
-        "cols": 1,
-        "rows": 1,
-        "y": 0,
-        "x": 4,
-        "type": "operation-stopwatch"
-    }
-```
-
-
-
-In unserem Beispiel wird das Widget mit einer Breite von 1 Spalten (cols) und einer Höhe von 1 Zeilen (rows) dargestellt. Die Position liegt hier ab Spalte 0 (y) und Zeile 4 (x).
+1. Öffne den [Wallboard-Builder](wallboard-builder) und schalte oben mit **Aktueller Modus** auf **alarm**.
+2. Klicke auf **Widget hinzufügen**, wähle **Alarmstopuhr (Zeit seit Alarmierung)** und dann **Zum Wallboard hinzufügen**.
+3. Ziehe das Widget an die gewünschte Stelle und in die gewünschte Größe.
+4. Klicke oben auf das Speichern-Symbol.

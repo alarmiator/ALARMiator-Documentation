@@ -43,6 +43,8 @@ Jeder ILS-Bereich und teilweise auch zusätzlich die darunter organisierten Land
 
 ## Konfiguration
 
+Du findest das Plugin unter **Admin → Plugins** im Reiter **Eingehend**. Mit dem Stift konfigurierst du es, mit dem Play-Symbol aktivierst du es.
+
 
 
 In den Plugin-Einstellungen musst Du folgende Konfiguration vornehmen:
@@ -52,7 +54,6 @@ In den Plugin-Einstellungen musst Du folgende Konfiguration vornehmen:
 
 |  |  |
 | --- | --- |
-| Plugin aktiv | **Ja / Nein** Damit das Plugin aktiviert ist und eine Verbindung zur KatSys Cloud aufnimmt muss hier Ja gewählt werden. |
 | Master Token | Trage hier das Dir übermittelte Master Token ein Es handelt sich dabei um eine lange Folge an Zahlen und Buchstaben |
 | Sub Token | Trage hier das Dir übermittelte Sub Token ein Es handelt sich dabei um eine lange Folge an Zahlen und Buchstaben |
 | PEM Datei | Zu den beiden Tokens hast Du eine PEM-Datei erhalten. Diese musst Du hier auf den ALARMiator Server hochladen |
@@ -61,3 +62,5 @@ In den Plugin-Einstellungen musst Du folgende Konfiguration vornehmen:
 | erweitere KatSys Einstellungen | Diese Einstellung ist für Entwicklungsumgebungen vorgesehen und sollte in aktiv genutzten Umgebungen auf **Nein** stehen. |
 | KatSys URL | Hier muss die Adresse des KatSys Cloud Dienstes eingetragen werden (normalerweise wss://connect.katsys.cloud) |
 | KatSys Port | Hier muss der Port des KatSys Cloud Dienstes eingetragen werden (normalerweise 81) |
+
+Beim **ILS Parser** hast du diese Auswahl: Landkreis Amberg-Sulzbach, Landkreis Erlangen Höchstadt (FW oder RD), Landkreis Nürnberger Land (FW oder RD), Landkreis Schwandorf und Benutzerdefinierter Parser.

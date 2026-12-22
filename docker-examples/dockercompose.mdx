@@ -1,4 +1,10 @@
 ```yml
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
 networks:
   alarmiator-network:
     name: alarmiator-network
@@ -9,6 +15,7 @@ services:
     networks:
       - alarmiator-network
     restart: always
+    logging: *default-logging
     image: alarmiator/alarmiator
     healthcheck:
       test: curl --fail http://localhost:5000 || exit 1
@@ -28,6 +35,7 @@ services:
       - alarmiator-network
     image: jc21/nginx-proxy-manager:latest
     restart: always
+    logging: *default-logging
     depends_on:
       alarmiator_service:
         condition: service_healthy

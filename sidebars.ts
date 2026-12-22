@@ -13,6 +13,7 @@ const sidebars: SidebarsConfig = {
         'docs-mobile/iosguidefuerbenutzer',
         'docs-mobile/lautlos-durchbrechungios',
         'docs-mobile/hydranteneintragen',
+        'docs-mobile/funktionenderapp',
 
       ],
     },
@@ -48,7 +49,6 @@ const sidebars: SidebarsConfig = {
           items: [
             'getting-started/Übersicht-Erstinstallation',
             'Docker/installationdesserversviadockercompose',
-            'installationalarmiator-servernativ',
             'installationraspberrypilinuxserver',
           ],
         },
@@ -68,6 +68,7 @@ const sidebars: SidebarsConfig = {
           collapsed: true,
           items: [
             'Admin/erste-einstellungen-im-adminpanel-nach-der-installation',
+            'Admin/nutzer-fuer-die-administration',
             'Admin/backupdeinesserverserstellen',
             'Admin/berechtigungsgruppenanlegen',
           ],
@@ -90,6 +91,7 @@ const sidebars: SidebarsConfig = {
         'rollenanlegen',
         'qualifikationenanlegen',
         'notfallkontakteintragen',
+        'status-und-verfuegbarkeit',
       ],
     },
 
@@ -234,6 +236,7 @@ const sidebars: SidebarsConfig = {
         'Übersichten/uebersicht-dashboard',
         'moduladministration',
         'grundeinstellungen',
+        'Admin/aufbewahrung-von-einsatzdaten',
         'email-verarbeitung',
         {
           type: 'category',

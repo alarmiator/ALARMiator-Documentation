@@ -5,161 +5,34 @@ slug: /uhrzeitdatum
 
 # Uhrzeit / Datum
 
-Dieses Widget zeigt die aktuelle Uhrzeit (hh:mm:ss) und das aktuelle Datum auf Deinem Wallboard an.
+Für Uhrzeit und Datum gibt es drei Widgets. Du fügst sie im [Wallboard-Builder](wallboard-builder) in der Bereitschafts-Ansicht über **Widget hinzufügen** ein und speicherst danach.
 
+## Uhrzeit / Datum (einfach)
+
+Zeigt Uhrzeit und Datum zusammen.
 
 ![](/img/Bildschirmfoto-2021-11-14-um-20.01.58.png)
 
+## Uhrzeit (digital / analog)
 
-
-Damit Du dieses Widget auf Deinem Wallboard nutzen kannst, musst Du folgenden Code-Block in die Idle-Konfigurationm Deines Wallboardprofils mit eintragen
-
-
-
-```
-{
-        "cols": 1,
-        "rows": 2,
-        "y": 2,
-        "x": 0,
-        "type": "clock-widget"
-    },
-```
-
-
-
-In diesem Beispiel ist das Uhrzeit-Widget eine Spalte breit (cols) und eine Zeile hoch (rows). Die Uhr wird in unserem Beispiel am linken Rand (x - 0) und ab der 3. Zeile angezeigt (y - 2).
-
-
-
-### Uhrzeit - Digital oder Analog
-
-
-
-ALARMiator bietet ein weiteres - alternatives - Widget für die Uhrzeitanzeige an. Dieses Widget zeigt nur die Uhrzeit an, der Admin kann wählen ob digital oder in form einer Analog-Uhr.
-
-
-
-#### Digitale Anzeige
-
+Zeigt nur die Uhrzeit, wahlweise digital oder als Zeigeruhr.
 
 ![](/img/Bildschirmfoto-2022-05-17-um-12.09.47.png)
 
-Standard
-
-
-
-![](/img/Bildschirmfoto-2022-05-17-um-12.28.29.png)
-
-Darkmode
-
-
-
-
-
-#### Analoge Anzeige
-
-
 ![](/img/image.png)
 
+Mit dem Stift am Widget stellst du Folgendes ein:
 
-
-
-## Konfiguration Uhr - digital
-
-
-
-```
-{
-        "cols": 1,
-        "rows": 2,
-        "y": 2,
-        "x": 0,
-        "type": "idle-clock-type2",
-        "showseconds": false
-    },
-```
-
-
-
-## Konfiguration Uhr - analog
-
-
-
-```
-{
-"cols": 2,
-"rows": 2,
-"y": 2,
-"x": 0,
-"type": "idle-clock-type2",
-"clocktype": "analog",
-"showdate": true,
-"datecolor": "#00FF00",
-"backgroundcolor": "#546e7a",
-"backgroundopacity": 80
-},
-```
-
-
-
-
-
-Folgende Parameter können für die Uhr definiert werden:
-
-
-
-
-|  |  |
+| Einstellung | Wirkung |
 | --- | --- |
-| `"darkmode": true` | sorgt für minimaleres Design des Widgets (abhängig von Sekundärfarbe) |
-| `"showseconds": false` | zeigt nur die Stunden und Minuten an (HH:MM) |
-| `"clocktype": "analog"` | legt fest, ob die Uhr als analoge ("analog") oder digitale ("digital") Uhr angezeigt werden soll |
-| `"showdate": true` | legt fest, ob in der analogen Uhr das Datum angezeigt werden soll oder nicht |
-| `"datecolor": "#FFFFFF"` | legt bei Anzeige des Datums in der analogen Uhr die Schriftfarbe für das Datum fest (Hex-Farbcode) |
-| `"backgroundcolor": "#FFFFFF"` | überschreibt die Standardmässige Hintergrundfarbe des Widget für die analoge Uhr (Hex-Farbcode) |
-| `"backgroundopacity": "#FFFFFF"` | legt optionale die Transparenz der Hintergrundfarbe des Widget für die analoge Uhr fest. 100 - keine Transparenz, 0 - voll transparent. Desto geringer der Wert ist, umso mehr scheint der Hintergrund des Wallboard durch. |
-
-
-
-
+| **Anzeigestil** | digital oder analog |
+| **Zeige Sekunden an** | nur bei der digitalen Uhr |
+| **Zeige Datum mit an** | nur bei der analogen Uhr |
+| **Schriftfarbe Datum** | nur bei der analogen Uhr |
+| **Hintergrundfarbe** und **Hintergrundtransparenz** | nur bei der analogen Uhr |
 
 ## Datum und Wochentag
 
-
-
-```
-{
-        "cols": 1,
-        "rows": 2,
-        "y": 2,
-        "x": 0,
-        "type": "idle-date",
-    },
-```
-
-
-
-Es gibt nun die Möglichkeit Parameter mitzugeben:
-
-
-
-
-|  |  |
-| --- | --- |
-| `"darkmode": true` | sorgt für minimaleres Design des Widgets (abhängig von Sekundärfarbe) |
-| `"fontsizedate": "25px"` | Schriftgröße des Datums (17.05.2022) |
-| `"fontsizeday": "30px"` | Schriftgröße des Wochentags (Dienstag) |
-| `"daymode": "onlyday"` | Länge des Datums:  "onlyday" - "DD" "dayandmonth" - "DD:MM" wird er weggelassen ist automatisch das komplette Datum angezeigt (DD:MM:YYYY) |
-
-
+Zeigt nur das Datum mit Wochentag. Über den Stift stellst du **Anzeigestil**, **Schriftgröße des Datums** und **Schriftgröße des Wochentags** ein.
 
 ![](/img/Bildschirmfoto-2022-05-17-um-12.09.38.png)
-
-Standard
-
-
-
-![](/img/Bildschirmfoto-2022-05-17-um-12.28.22.png)
-
-Darkmode

@@ -5,63 +5,28 @@ slug: /einsatzmittel-statuserweitert
 
 # Einsatzmittel-Status erweitert
 
-Dieses Widget zeigt den aktuellen Status Deiner Einsatzmittel auf Deinem Wallboard an.
-
-
-
-
-Damit Du dieses Widget nutzen kannst, füge folgenden Code-Block in die Idle-Konfiguration oder Alarm-Konfiguration Deines Wallboardprofiles ein:
-
-
-
-```
-    {
-        "cols": 1,
-        "rows": 3,
-        "y": 1,
-        "x": 2,
-        "type": "extended-gear-states",
-        "caption": "Organisationen",
-        "organizationNames": [
-            "FFW Musterstadt",
-            "RD Musterstadt",
-            "Bereitschaft Musterstadt"
-        ]
-    }
-```
-
-
-
-In unserem Beispiel wird das Widget mit einer Breite von 1 Spalten (cols) und einer Höhe von 3 Zeilen (rows) dargestellt. Die Position liegt hier ab Spalte 1 und Zeile 2.
-
-
-
-Die "organizationnames" müssen 1:1 vorhandenen Organisationen auf deinem Server entsprechen!
-
-
-
-### Aktuelle Änderungen (nur im dev Branch nicht im Realease)
-
-
-
-Es gibt nun die Möglichkeit Parameter mitzugeben:
-
-
-
-
-|  |  |
-| --- | --- |
-| `"darkmode": true` | sorgt für minimaleres Design des Widgets (abhängig von Sekundärfarbe) |
-| `"organizationNames": ["FFW Musterstadt", "RD Musterstadt"]` | Die "organizationnames" müssen 1:1 vorhandenen Organisationen auf deinem Server entsprechen! |
-
-
+Dieses Widget zeigt den Status von Einsatzmitteln, die du selbst auswählst.
 
 ![](/img/Bildschirmfoto-2022-05-17-um-13.08.39.png)
 
-Standard
+## Auf das Wallboard holen
 
+1. Öffne den [Wallboard-Builder](wallboard-builder) und schalte oben mit **Aktueller Modus** auf **idle** (Bereitschaft).
+2. Klicke auf **Widget hinzufügen**, wähle **Einsatzmittel Status (erweitert)** und dann **Zum Wallboard hinzufügen**.
+3. Ziehe das Widget an die gewünschte Stelle und in die gewünschte Größe.
+4. Klicke oben auf das Speichern-Symbol.
 
+## Einstellungen
 
-![](/img/Bildschirmfoto-2022-05-17-um-13.08.19.png)
+Mit dem Stift am Widget stellst du Folgendes ein:
 
-Darkmode
+| Einstellung | Wirkung |
+| --- | --- |
+| **Überschrift** | Titel über der Liste |
+| **Einsatzmittel** | welche Fahrzeuge und Geräte angezeigt werden |
+| **Anzeigestil** | wie die Einträge dargestellt werden |
+| **Spaltenanzahl** | in wie vielen Spalten angezeigt wird |
+| **Schriftgröße des Status / des Labels** | Größe der Schrift |
+| **Zeitfenster für kürzliche Statusänderungen** | wie lange ein neuer Status blinkt (in Sekunden) |
+
+Du kannst das Widget auch in der Alarm-Ansicht verwenden.

@@ -7,185 +7,75 @@ slug: /mitglieder-anlegen
 
 ## Mitglied manuell anlegen
 
+Navigiere zu **Stammdaten → Mitglieder** und klicke auf **+ Neu**.
 
+![Mitgliederliste unter Stammdaten → Mitglieder](/img/ui/stammdaten/mitglieder-liste.png)
 
-Navigiere zu Stammdaten  Standorte und klicke auf das blaue + Symbol.
+Das Formular ist in mehrere Schritte aufgeteilt. Über die Leiste oben kannst du zwischen ihnen wechseln.
 
+![Schritt Personaldaten im Formular Neues Mitglied anlegen](/img/ui/stammdaten/mitglied-anlegen-personaldaten.png)
 
+Pflichtfelder sind mit einem roten Stern markiert. Hinterlege unter **Kommunikation** möglichst eine E-Mail-Adresse, sonst können dem Mitglied später keine Zugangsdaten geschickt werden.
 
-Es öffnet sich folgendes Fenster:
+In den Schritten **Gruppen**, **Rollen** und **Qualifikationen** legst du fest, wozu das Mitglied gehört. Für die Alarmierung sind vor allem die Gruppen wichtig: Sie legen fest, welche Alarmierungen das Mitglied erhält. Wie man eine Gruppe anlegt, erfährst du unter [Gruppen anlegen](/docs/gruppen-anlegen).
 
+![Schritt Gruppen im Mitgliederformular](/img/ui/stammdaten/mitglied-anlegen-zuordnungen.png)
 
-![](/img/image-20-1024x486.png)
+Unter **Login** kannst du direkt einen Benutzer-Account anlegen. Lässt du den Benutzernamen leer, wird kein Login erstellt; das geht auch später unter [Benutzer anlegen](/docs/benutzer-anlegen).
 
+![Schritt Login mit Benutzername und Startpasswort](/img/ui/stammdaten/mitglied-anlegen-login.png)
 
+Klicke auf **Speichern**. Dein neues Mitglied ist nun in der Mitgliederliste zu sehen.
 
-Hier gibst du die jeweiligen Daten für dein Mitglied ein.
+## Mitglied bearbeiten
 
+Klickst du in der Liste auf ein Mitglied, öffnet sich seine Detailseite. Mit dem Stift oben rechts kannst du Anpassungen vornehmen.
 
+![Detailseite eines Mitglieds](/img/ui/stammdaten/mitglied-details.png)
 
-Wenn du alles eingegeben hast klicke auf Speichern.
+## Mehrere Mitglieder auf einmal bearbeiten
 
+Setze in der Liste links einen Haken bei den Mitgliedern, die du ändern möchtest. Oben erscheint dann eine Leiste.
 
+![Zwei ausgewählte Mitglieder mit der Leiste für Sammelaktionen](/img/ui/stammdaten/mitglieder-sammelbearbeitung.png)
 
-Dein neues Mitglied ist nun in der Mitgliederliste zu sehen.
+Über **Bearbeiten …** änderst du Angaben für alle ausgewählten Mitglieder gleichzeitig. Du kannst außerdem Stammdatenblätter erstellen, die Auswahl als CSV-Datei speichern oder die Mitglieder löschen.
 
+## Mitglied löschen oder anonymisieren
 
-![](/img/image-21-1024x101.png)
+Über den roten Papierkorb löschst du ein Mitglied mit allem, was dazugehört.
 
+Manchmal geht das nicht, zum Beispiel weil das Mitglied schon bei Einsätzen oder Lehrgängen eingetragen ist. Dann bietet dir ALARMiator an, das Mitglied zu **anonymisieren**.
 
+![Rückfrage zum Anonymisieren eines Mitglieds](/img/ui/stammdaten/mitglied-anonymisieren.png)
 
-Klickst du auf den grünen Stift, kannst du Anpassungen vornehmen.
+Dabei werden alle persönlichen Daten und der Login gelöscht. Die Einträge zu Einsätzen, Ausbildungen und Ausrüstung bleiben erhalten und gehören dann zu "Ehemaliges Mitglied #Nummer". So stimmt deine Dokumentation weiterhin, ohne dass jemand beim Namen genannt wird.
 
+<InfoBox type="warning" title="Nicht rückgängig zu machen">
+Prüfe vor dem Bestätigen, ob du das richtige Mitglied ausgewählt hast.
+</InfoBox>
 
+## Mitglieder aus Excel importieren
 
-Nach der Erstanlegung kannst du zum Beispiel Rollen und Gruppen für die Alarmierung vergeben.
+Hast du deine Mitglieder schon in einer Excel-Liste, kannst du sie direkt übernehmen.
 
+### Liste vorbereiten
 
+In der ersten Zeile stehen die Überschriften, darunter kommt pro Zeile ein Mitglied. **Vorname** und **Nachname** sind Pflicht. Speichere die Datei als **.xlsx** oder **.xlsm**. Pro Durchgang gehen bis zu 2000 Zeilen.
 
-Klickst du auf den grünen Stift siehst du links folgendes Menü:
+Du kannst außerdem diese Angaben mitbringen: Anrede, Titel, Geschlecht, Geburtstag, Datum verstorben, Straße, Postleitzahl, Ort, Bundesland, Land, Mitgliedsnummer, DJF-Nummer, Eintritt, Austritt, Eintritt und Ausscheiden aktiver Dienst, Dienstmonate in anderer Organisation sowie Telefon, Mobiltelefon und E-Mail (privat und dienstlich).
 
+Datumsangaben schreibst du am besten so: Jahr-Monat-Tag, zum Beispiel 1990-04-12.
 
+### Importieren
 
-![](/img/image-22.png)
+1. Öffne **Stammdaten → Mitglieder** und klicke auf **Excel-Import**.
+2. Wähle deine Datei aus und dann die Organisation, zu der die neuen Mitglieder gehören sollen.
 
-Hier kannst du alles notwendige für dein Mitglied angeben.
+![Excel-Datei auswählen](/img/ui/stammdaten/mitglieder-import-datei.png)
 
+3. Ordne die Spalten zu. Bekannte Überschriften erkennt ALARMiator von selbst. Spalten, die du nicht brauchst, stellst du auf **Nicht importieren**.
 
+![Spalten den Feldern zuordnen](/img/ui/stammdaten/mitglieder-import-spalten.png)
 
-Für die Alarmierung sind vor allem die Gruppen wichtig. Dort gibst du an für welche Gruppen dieses Mitglied Alarmierungen erhält. Wie man eine Gruppe anlegt erfährst du im zugehörigen Walkthrough.
-
-
-
-
-## Mitglieder über den Excel Import anlegen
-
-
-
-### Importierbare Daten
-
-
-
-Alle Datumfelder müssen im ISO-Format angegeben sein also: YYYY-MM-DD
-
-
-
-* Anrede
-* Titel
-* Vorname
-* Nachname
-* Geburtstag
-* Datum verstorben
-* Straße
-* Postleitzahl
-* Stadt
-* Bundesland
-* Land
-* Mitgliedsnummer
-* DJF Nummer
-* Datum Eintritt
-* Datum Austritt
-* Datum Eintritt Aktivendienst
-* Datum Ausscheiden Aktivendienst
-* Aktive Monate Fremdorganisation
-* Telefonnummer
-* Email-Addresse
-* Mobiltelefonnummer
-* Geschlecht
-
-
-
-### Excel Liste anlegen
-
-
-
-Alternativ kannst du hier auch eine Musterdatei herunterladen:
-
-
-
-[ALARMiator-Mitgliederimport.xlsx](https://handbuch.alarmiator.de/wp-content/uploads/2022/02/ALARMiator-Mitgliederimport.xlsx)[Herunterladen](https://handbuch.alarmiator.de/wp-content/uploads/2022/02/ALARMiator-Mitgliederimport.xlsx)
-
-
-
-Die zu importierende Excel List muss als einer dieser Formate gespeichert werden:
-
-
-
-* xls
-* xlsx
-* xlsm
-
-
-
-Vor dem Eintragen der Daten solltest du in Excel alle Spalten die du brauchst als "Textspalte" einstellen.
-
-
-
-Drücke dazu "STRG + A". Es sollten alle Zellen markiert sein. Klicke nun Rechtsklick auf eine Spalte.
-
-
-
-Du solltest nun folgendes sehen:
-
-
-![](/img/image-30-1024x675.png)
-
-
-
-Klicke nun auf "Zellen formatieren ...".
-
-
-![](/img/image-31.png)
-
-
-
-Wähle Text aus und klicke OK. Nun sind alle Zellen Textzellen.
-
-
-
-Nun kannst du in die Erste Zeile die gewünschten Headernamen eintragen und darunter die Daten deiner Mitglieder.
-
-
-
-### Excel Liste hochladen und importieren
-
-
-
-Navigiere zu Stammdaten  Mitglieder und klicke auf das Excel Sheet Symbol neben dem blauen + Symbol.
-
-
-
-Es öffnet sich folgendes Fenster:
-
-
-![](/img/image-32.png)
-
-
-
-Lade hier deine Datei hoch und klicke auf Schritt 2.
-
-
-![](/img/image-33-1024x330.png)
-
-
-
-Hier wählst du aus in welchem Sheet die Mitglieder stehen und zu welcher Organisation Sie gehören.
-
-
-
-Klicke auf Schritt 3.
-
-
-![](/img/image-34-1024x541.png)
-
-
-
-Hier kannst du Zuweisen welche Spalten in deiner Excel Datei, welchen zu importierenden Daten entsprechen.
-
-
-
-Das wurde hier bereits beispielhaft gemacht. Solltest du eine Spalte nicht importieren wollen kannst du Sie auf "Nicht importieren" lassen. Zwingend importieren musst du nur Vorname und Nachname.
-
-
-
-Bist du mit deinen Zuweisungen fertig Klickst du auf unten auf den grünen Button und deine Mitglieder werden importiert. Du siehst Sie nun in deiner Mitgliederliste.
+4. Im letzten Schritt prüfst du alles noch einmal. Zeilen mit Fehlern werden nicht importiert, und bei möglichen Doppelgängern bekommst du einen Hinweis. Gespeichert wird erst, wenn du dort den Import bestätigst.

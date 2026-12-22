@@ -5,31 +5,15 @@ slug: /routezureinsatzstellealskarte
 
 # Route zur Einsatzstelle als Karte
 
-Dieses Widget zeigt die Route vom Standort des Wallboards bis zum Einsatzort an.
-
+Dieses Widget zeigt die Route vom Standort des Wallboards bis zum Einsatzort.
 
 ![](/img/image-41.png)
 
+## Auf das Wallboard holen
 
+1. Öffne den [Wallboard-Builder](wallboard-builder) und schalte oben mit **Aktueller Modus** auf **alarm**.
+2. Klicke auf **Widget hinzufügen**, wähle **Karte Route zur Einsatzstelle** und dann **Zum Wallboard hinzufügen**.
+3. Ziehe das Widget an die gewünschte Stelle und in die gewünschte Größe.
+4. Klicke oben auf das Speichern-Symbol.
 
-Damit Du dieses Widget nutzen kannst, füge folgenden Code-Block in die Alarm-Konfiguration Deines Wallboardprofiles ein:
-
-
-
-```
-    {
-        "cols": 2,
-        "rows": 2,
-        "y": 1,
-        "x": 3,
-        "type": "operation-map-directions"
-    }
-```
-
-
-
-In unserem Beispiel wird das Widget mit einer Breite von zwei Spalten (cols) und einer Höhe von zwei Zeilen (rows) dargestellt. Die Position liegt hier ab Spalte 1 (y) und Zeile 3 (x).
-
-
-
-Damit die Route berechnet werden kann, muss ein API-Key in den Grundeinstellungen eingetragen sein. [Hier geht es zum Grundeinstellungswalkthrough.](erste-einstellungen-im-adminpanel-nach-der-installation)
+Damit die Route berechnet werden kann, brauchst du einen API-Key für die Routenberechnung. Wo du ihn einträgst, steht unter [Grundeinstellungen](grundeinstellungen). Außerdem muss im Wallboardprofil ein Standort gewählt sein.
