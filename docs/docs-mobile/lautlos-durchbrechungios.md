@@ -23,6 +23,8 @@ Während des ersten Starts der App erscheint ein Pop-Up Fenster, in dem das Smar
 
 In der App kannst du das später unter den Einstellungen mit **Auch im Lautlos-Modus** ein- und ausschalten.
 
+![Einstellungen der App mit dem Schalter Auch im Lautlos-Modus](/img/ui/app/ios-einstellungen.png)
+
 
 
 Diese Einstellung macht in Zeiten Sinn, in denen man als Anwender zwar informiert werden möchte, aber eine Lautlos-Schaltung dennoch greifen soll (z.B. im Urlaub oder anderen Zeiträumen, in denen man nicht anrücken könnte).
