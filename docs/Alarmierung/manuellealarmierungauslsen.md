@@ -19,7 +19,7 @@ Zum Auslösen einer manuellen Alarmierung navigiere innerhalb des Web-Frontends 
 
 Nun erscheint ein Formular mit drei Schritten, das Dir eine schnelle und unkomplizierte Alarmauslösung gestattet. Wichtig: Beim Abschluss werden die ausgewählten Gruppen sofort alarmiert. Einen Einsatz, der bereits vorbei ist, erfasst Du ohne Alarmierung über die **Einsatznacherfassung**.
 
-Du kannst eine Alarmierung auch direkt aus der App auslösen, wenn du dafür das Recht hast. Mehr dazu unter [Alarm aus der App auslösen](docs-mobile/status-einsaetze-termine#alarm-aus-der-app-auslösen).
+Du kannst eine Alarmierung auch direkt aus der App auslösen, wenn du dafür das Recht hast. Mehr dazu unter [Alarm aus der App auslösen](docs-mobile/fuehrungskraefte#alarm-aus-der-app-auslösen).
 
 <InfoBox type="info" title="Benötigte Rechte">
 In der Weboberfläche brauchst du **Einsätze** und **Alarmierung**, jeweils mindestens **Lesen & Schreiben**. Für die App brauchst du **Alarmierung: Lesen, Schreiben & Löschen**.

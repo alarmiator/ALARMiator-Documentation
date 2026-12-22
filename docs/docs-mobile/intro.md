@@ -1,119 +1,54 @@
 ---
 title: ALARMiator Mobile App
+sidebar_label: Überblick
 ---
 
-Die ALARMiator Mobile App ist für **iOS** und **Android** verfügbar und ermöglicht es Einsatzkräften, Alarmierungen zu empfangen und darauf zu reagieren.
+# Die ALARMiator-App
 
-## 📱 Download
+Mit der ALARMiator-App bekommst du Alarme deiner Organisation aufs Handy, gibst Rückmeldung, meldest deinen Status und siehst Termine und Nachrichten. Die App gibt es für **iPhone** und **Android**. Beide funktionieren gleich, Unterschiede stehen jeweils als Hinweis dabei.
 
-- **Android**: [Im Google Play Store](https://play.google.com/store/apps/details?id=de.alarmiator.android)
-- **iOS**: [Im Apple App Store](https://apps.apple.com/de/app/alarmiator-mobile/id1532501247)
+- **iPhone**: [im App Store](https://apps.apple.com/de/app/alarmiator-mobile/id1532501247)
+- **Android**: [im Google Play Store](https://play.google.com/store/apps/details?id=de.alarmiator.android)
 
-## 🚀 Schnellstart
+Welche Bereiche du siehst, hängt davon ab, was dein Admin eingerichtet hat und welche Rechte du hast.
 
-### Voraussetzungen
-- ALARMiator Server ist eingerichtet und erreichbar
-- Dein Blatt **Zugangsdaten** vom Administrator (mit QR-Code)
+![Einsatzliste der App](/img/ui/app/ios-einsaetze.png)
 
-### Erste Schritte
+## Die Bereiche der App
 
-1. **App installieren**
-2. **Instanz hinzufügen** und den QR-Code scannen
-3. **Eigenes Passwort festlegen**
-4. **Berechtigungen erteilen** und die Hinweise der App befolgen
-5. **Probealarm anfordern**
+Unten in der App wechselst du zwischen fünf Bereichen:
 
-## 📖 Plattform-spezifische Anleitungen
+| Bereich | Wofür |
+| --- | --- |
+| **Einsätze** | aktuelle Einsätze, Alarmbildschirm und Rückmeldung |
+| **Termine** | Übungen und Termine, Zu- und Absagen, Anwesenheit |
+| **Nachrichten** | Mitteilungen, Hinweise zu Terminen und Fahrzeugen, Systemmeldungen |
+| **Status** | deinen persönlichen Status melden, Abwesenheiten, Statusübersicht |
+| **Menü** | Hydrantenkarte, Koordinatenumrechner, Einstellungen |
 
-### Android
-→ [Android Benutzerhandbuch](android-guide-fuer-benutzer)
+Oben rechts unter **Einsätze** öffnest du deine **Benutzerprofile**: eins je Organisation, mit Probealarm, Kalender-Abo und den Einstellungen dieser Organisation.
 
-**Wichtige Themen:**
-- Akkuoptimierung deaktivieren
-- Toneinstellungen konfigurieren
-- Probealarm anfordern
-- Alarmierungsbildschirm verstehen
+Die App folgt dem hellen oder dunklen Erscheinungsbild deines Handys.
 
-### iOS
-→ [iOS Benutzerhandbuch](ios-guide-fuer-benutzer)
+## Das Handbuch
 
-**Wichtige Themen:**
-- Kritische Hinweise aktivieren (Lautlos durchbrechen)
-- Toneinstellungen konfigurieren
-- Probealarm anfordern
-- Alarmierungsbildschirm verstehen
+1. [Einrichten](einrichten.md): App verbinden, mehrere Organisationen, Gerätefreigabe, Probealarm
+2. [Alarm empfangen](alarm-empfangen.md): Alarmbildschirm, Rückmeldung, Feedback, Karte, Einsatzabbruch, Infoalarm
+3. [CarPlay und Android Auto](carplay-android-auto.md): Einsätze im Auto
+4. [Mein Status und Abwesenheiten](mein-status.md): Status melden, Urlaub, Arbeitszeiten und Schichten
+5. [Termine](termine.md): Rückmeldung, Anwesenheit per QR-Code, Kalender-Abo
+6. [Nachrichten](nachrichten.md)
+7. [Einstellungen](einstellungen.md): Töne, Gruppen-Töne, Zeitsteuerung, Karte
+8. [Werkzeuge](werkzeuge.md): Hydrantenkarte, Koordinatenumrechner, Statusübersicht
+9. [Für Führungskräfte](funktionenderapp.md): Alarm auslösen, Einsatz beenden oder abbrechen, Termine verwalten
 
-**Besonderheit iOS:**
-→ [Lautlos-Durchbrechung erklärt](lautlos-durchbrechung-ios)
+Besonderheiten der Plattformen: [iPhone](iosguidefuerbenutzer.md) und [Android](androidguidefuerbenutzer.md).
 
-## ⚙️ Wichtige Funktionen
+## Alarm kommt nicht an?
 
-### Alarmierung empfangen
-- Push-Benachrichtigungen mit Klingelton
-- Lautlos-Durchbrechung (iOS mit kritischen Hinweisen)
-- Detaillierte Einsatzinformationen
+1. Zeigt die App **Alarmierung bereit**? Wenn nicht, befolge den Hinweis der App (iPhone: [kritische Hinweise](iosguidefuerbenutzer.md#damit-alarme-zuverlässig-ankommen), Android: [Akku-Optimierung](androidguidefuerbenutzer.md#damit-alarme-zuverlässig-ankommen)).
+2. Steht im Benutzerprofil **Gerät wartet auf Freigabe**? Dann muss dein Admin das Gerät freigeben, siehe [Endgeräte aktivieren](/docs/endgeraet-aktivieren).
+3. Ist die [Zeitsteuerung](einstellungen.md#zeitsteuerung) der Organisation gerade auf stumm?
+4. Fordere einen [Probealarm](einrichten.md#probealarm) an und teste mit gesperrtem Handy.
 
-### Rückmeldung senden
-- "Komme" / "Komme Nicht"
-- Qualifikationen werden übermittelt
-- Echtzeit-Übersicht für alle Einsatzkräfte
-
-### Navigation
-- Direkte Navigation zum Einsatzort
-- Karte mit Einsatzstelle
-- Routenberechnung
-
-### Hydrantenverwaltung
-- Hydranten in Karte anzeigen
-- Neue Hydranten eintragen
-- Hydranteninformationen abrufen
-
-### Mehrere Profile
-- Mehrere Server/Organisationen gleichzeitig
-- Profile-spezifische Einstellungen
-- Farbcodierung zur besseren Übersicht
-
-## 🔧 Wichtige Einstellungen
-
-### Akkuoptimierung (Android)
-**Muss deaktiviert werden**, um zuverlässig Alarme zu empfangen!
-→ Details im [Android Guide](android-guide-fuer-benutzer/#damit-alarme-zuverlässig-ankommen)
-
-### Kritische Hinweise (iOS)
-**Muss aktiviert werden** für Lautlos-Durchbrechung!
-→ Details im [iOS Guide](ios-guide-fuer-benutzer/#damit-alarme-zuverlässig-ankommen)
-
-### Toneinstellungen
-- Klingelton auswählen
-- Lautstärke festlegen
-- Dauer des Klingeltons
-- Text-to-Speech für Alarmstichwort
-- Bildschirm aufwecken
-
-### Zeitsteuerung
-- Alarmierungen zeitlich begrenzen
-- Nur zu bestimmten Zeiten alarmiert werden
-- Pro Profil konfigurierbar
-
-## 🆘 Probleme?
-
-### Alarm kommt nicht an
-1. **Akkuoptimierung** (Android) deaktiviert?
-2. **Kritische Hinweise** (iOS) aktiviert?
-3. Zeigt die App **Gerät wartet auf Freigabe**? Dann muss dein Administrator es freigeben.
-4. **Internetverbindung** vorhanden?
-
-### Probealarm funktioniert nicht
-- Ab dem zweiten Gerät muss der Administrator es freigeben
-- → [Endgeräte aktivieren](/docs/endgeraet-aktivieren)
-
-### Weitere Hilfe
-
-Setze dich zuerst mit deinem Administrator in Kontakt, ob dein Endgerät bereits aktiviert worden ist oder ob hier eine Einstellung fehlt.
-
-- [Server-Troubleshooting](/docs/eserfolgtkeinealarmierung)
-- [Community Forum](https://community.alarmiator.de)
-
----
-
-**Hinweis**: Die Mobile Apps werden kontinuierlich weiterentwickelt. Halte deine App immer auf dem aktuellen Stand!
+Hilft das nicht, frag deinen Admin. Für Admins: [Es erfolgt keine Alarmierung](/docs/eserfolgtkeinealarmierung).

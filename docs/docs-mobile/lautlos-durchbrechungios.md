@@ -1,30 +1,16 @@
 ---
-title: "Lautlos - Durchbrechung iOS"
+title: "Lautlos-Durchbrechung iPhone"
 slug: /docs-mobile/lautlos-durchbrechung-ios
 ---
 
-# Lautlos - Durchbrechung iOS
+# Lautlos-Durchbrechung iPhone
 
-Unsere App für Apple iPhones hat von Apple die Freigabe, eine lautlos-/Ruhe-Einstellung zu durchbrechen im Falle einer Alarmierung.
+Apple erlaubt der ALARMiator-App, bei einem Alarm den Lautlos-Modus und Fokus-Einstellungen wie „Nicht stören“ zu durchbrechen. Diese Berechtigung („kritische Hinweise“) vergibt Apple nur auf Antrag und nach eigener Prüfung.
 
+Damit sie greift, muss jeder Anwender beim ersten Start der App die Frage nach den **kritischen Hinweisen** mit **Erlauben** beantworten. Wie man das nachholt, steht unter [Besonderheiten iPhone](iosguidefuerbenutzer.md#damit-alarme-zuverlässig-ankommen).
 
-
-Diese Berechtigung muss extra durch den Entwickler einer App bei Apple beantragt werden und wird nur nach eingehender Prüfung durch Apple selber erteilt.
-
-
-
-Damit Deine iOS Anwender die Lautlos-Durchbrechung nutzen können, müssen sie die entsprechende Berechtigung dazu beim ersten Start der App erteilen.
-
-
-
-Während des ersten Starts der App erscheint ein Pop-Up Fenster, in dem das Smartphone den Anwender befragt, ob er sog. "Critical Alerts" zulassen möchte für die App. Diese Frage muss mit "ja" beantwortet werden.
-
-
-
-In der App kannst du das später unter den Einstellungen mit **Auch im Lautlos-Modus** ein- und ausschalten.
+In der App schaltest du die Durchbrechung in den Einstellungen mit **Auch im Lautlos-Modus** ein und aus.
 
 ![Einstellungen der App mit dem Schalter Auch im Lautlos-Modus](/img/ui/app/ios-einstellungen.png)
 
-
-
-Diese Einstellung macht in Zeiten Sinn, in denen man als Anwender zwar informiert werden möchte, aber eine Lautlos-Schaltung dennoch greifen soll (z.B. im Urlaub oder anderen Zeiträumen, in denen man nicht anrücken könnte).
+Ausschalten ist sinnvoll, wenn du zwar informiert werden möchtest, der Lautlos-Modus aber trotzdem gelten soll, zum Beispiel im Urlaub oder wenn du ohnehin nicht anrücken könntest. Für feste Zeiten eignet sich auch die [Zeitsteuerung](einstellungen.md#zeitsteuerung).
