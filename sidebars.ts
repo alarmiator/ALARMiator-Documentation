@@ -284,6 +284,7 @@ const sidebars: SidebarsConfig = {
           items: [
             'Admin/backupdeinesserverserstellen',
             'updatedesalarmiatorservers',
+            'Admin/update-auf-2-0',
             'Docker/vonnativerinstallationzudockercomposemigrieren',
           ],
         },
