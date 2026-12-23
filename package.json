@@ -29,7 +29,10 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
+    "@fontsource/montserrat": "^5.3.1",
     "gh-pages": "^6.3.0",
+    "satori": "^0.67.1",
+    "sharp": "^0.35.6",
     "typescript": "~7.0.2"
   },
   "browserslist": {

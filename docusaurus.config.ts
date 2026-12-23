@@ -1,6 +1,7 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import socialCardsPlugin from './plugins/social-cards';
 
 const config: Config = {
   title: 'ALARMiator Dokumentation',
@@ -44,6 +45,8 @@ const config: Config = {
   ],
 
   plugins: [
+    // Link preview image with the page title for every page
+    socialCardsPlugin,
     // Local search
     [
       require.resolve('@cmfcmf/docusaurus-search-local'),
@@ -64,13 +67,10 @@ const config: Config = {
     metadata: [
       { name: 'keywords', content: 'ALARMiator, Feuerwehr, BOS, Katastrophenschutz, Mobile Zusatzalarmierung, Einsatzverwaltung, Mitgliederverwaltung, Organisationsverwaltung' },
       { name: 'description', content: 'Offizielle Dokumentation für ALARMiator - Die kostenlose ehrenamtlich entwickelte Lösung für Zusatzalarmierung und Organisationsverwaltung von Rettungsorganisationen' },
-      { property: 'og:title', content: 'ALARMiator Dokumentation' },
       { property: 'og:description', content: 'Komplette Anleitung für Installation, Konfiguration und Betrieb von ALARMiator Server und Mobile Apps' },
       { property: 'og:type', content: 'website' },
       { property: 'og:locale', content: 'de_DE' },
       { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: 'ALARMiator - Dokumentation' },
-      { name: 'twitter:description', content: 'Open-Source Alarmierung für BOS-Einheiten' },
     ],
     colorMode: { 
       respectPrefersColorScheme: true,
