@@ -308,6 +308,8 @@ const sidebars: SidebarsConfig = {
       collapsed: true,
       items: [
         'Docker/dockertroubleshooting',
+        'serveranalyse',
+        'administrator-wiederherstellen',
         'externeipadressewirdnichtaktualisiert',
         'wasmacheichwennichbereitsserviceswebserveraufmeinemhosthabe',
       ],
