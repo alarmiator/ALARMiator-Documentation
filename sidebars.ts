@@ -40,6 +40,16 @@ const sidebars: SidebarsConfig = {
 
   // Server Dokumentation
   serverSidebar: [
+    // Anleitungen für Admins nach einem Server-Update
+    {
+      type: 'category',
+      label: '🆕 Nach dem Update (für Admins)',
+      collapsed: false,
+      items: [
+        'Admin/update-auf-2-0',
+      ],
+    },
+
     'intro',
 
     // ALARMiator Allgemein
@@ -79,6 +89,7 @@ const sidebars: SidebarsConfig = {
             'eigenedomaineinrichten',
             'getting-started/NginxProxyManagerVerschlüsseln',
             'alternativereverseproxies',
+            'domain-wechseln',
           ],
         },
         {
@@ -284,7 +295,6 @@ const sidebars: SidebarsConfig = {
           items: [
             'Admin/backupdeinesserverserstellen',
             'updatedesalarmiatorservers',
-            'Admin/update-auf-2-0',
             'Docker/vonnativerinstallationzudockercomposemigrieren',
           ],
         },
