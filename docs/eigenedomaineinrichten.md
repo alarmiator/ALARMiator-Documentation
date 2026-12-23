@@ -7,6 +7,8 @@ slug: /eigenedomaineinrichten
 
 Damit Dein ALARMiator Server aus dem öffentlichen Internet erreichbar ist, musst Du Deinem Server eine Domain geben. Hier gibt es mehrere Möglichkeiten, die von Deinem Router abhängen.
 
+Hast du schon eine Domain und willst sie wechseln? Dann folge [Auf eine neue Domain umziehen](domain-wechseln.md).
+
 
 
 ## VPS (empfohlen)

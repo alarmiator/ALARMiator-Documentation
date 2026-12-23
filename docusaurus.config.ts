@@ -92,8 +92,8 @@ const config: Config = {
       },
       items: [
         {
-          type: 'docSidebar',
-          sidebarId: 'serverSidebar',
+          type: 'doc',
+          docId: 'intro',
           position: 'left',
           label: 'Server Doku',
         },
