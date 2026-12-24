@@ -13,6 +13,8 @@ Vergib einen **Gruppennamen** und ein **Kürzel** und wähle die **Organisation*
 
 Schalte **In Statusverwaltung nutzbar** ein, wenn die Gruppe in der Statusverwaltung auftauchen soll.
 
+Unter **Einsätze → Statusgruppen** ordnest du der Gruppe dann im Abschnitt **Statuszugriff** Fahrzeuge zu. So legst du fest, welche Fahrzeuge die Mitglieder der Gruppe mit ihrem Status in der App und über die API sehen.
+
 Über die Gruppen wird gesteuert, welches Mitglied welche Alarmierungen erhält. Dazu können Gruppen Mitgliedern auch später zugewiesen werden unter **Stammdaten → Mitglieder**.
 
 Gruppen gehören zu einer Organisation, sie können aber an alle Mitglieder organisationsunabhängig zugewiesen werden.
