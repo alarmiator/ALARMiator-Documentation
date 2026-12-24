@@ -7,6 +7,12 @@ slug: /administrator-wiederherstellen
 
 `recover-admin.js` macht ein **vorhandenes** Benutzerkonto zum Superuser: Das Konto wird aktiviert und bekommt volle Rechte auf alle Organisationen. Das Passwort bleibt unverändert.
 
+<InfoBox type="danger" title="Nur für Server-Administratoren">
+Diese Anleitung kann nur ein Administrator ausführen, der **SSH-Zugriff** auf den Host hat und dort Mitglied der Gruppe **`docker`** ist.
+
+Sie ist ausschließlich dafür gedacht, **ein einzelnes** Superuser-Konto bewusst wiederherzustellen.
+</InfoBox>
+
 ## Skript herunterladen
 
 Wechsle auf deinem Server in den Ordner, in dem deine `docker-compose.yml` liegt, und lade das Skript herunter:
