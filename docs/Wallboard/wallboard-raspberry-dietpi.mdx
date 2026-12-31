@@ -1,0 +1,266 @@
+---
+title: "Wallboard auf dem Raspberry Pi einrichten"
+description: "Raspberry Pi mit DietPi und dem ALARMiator-Setup-Assistenten automatisch als Wallboard einrichten"
+slug: /wallboard-raspberry-dietpi
+---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+# Wallboard auf dem Raspberry Pi einrichten
+
+Mit dem Setup-Assistenten machst du aus einem Raspberry Pi ein Wallboard, das nach dem Einschalten von selbst startet. Du beantwortest am PC oder Mac ein paar Fragen, steckst die SD-Karte in den Pi und wartest, bis die Installation durchgelaufen ist. Als Betriebssystem dient [DietPi](https://dietpi.com), ein schlankes Linux ohne Desktop.
+
+Bei der Einrichtung entstehen außerdem zwei Wächter: Einer stellt eine abgebrochene WLAN-Verbindung wieder her, der andere startet den Browser neu, wenn er abgestürzt ist.
+
+Getestet ist die Einrichtung auf einem Raspberry Pi Zero 2 W mit DietPi v10. Arbeite vor der Inbetriebnahme trotzdem die [Funktionstests](#funktionstests) und die [Checkliste](#checkliste-vor-der-inbetriebnahme) ab, denn WLAN, Monitor und Netzteil sind überall anders.
+
+## Was du brauchst
+
+**Hardware**
+
+* Raspberry Pi Zero 2 W. Andere Modelle sind mit dem Assistenten noch nicht getestet.
+* microSD-Karte mit mindestens 16 GB, für den Dauerbetrieb am besten „High Endurance“
+* Passendes Netzteil und einen Adapter von Mini-HDMI auf HDMI
+* Monitor oder Fernseher mit HDMI, am besten Full HD (1920 × 1080)
+* PC oder Mac mit SD-Kartenleser
+
+**Software**
+
+* [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+* [DietPi v10](https://dietpi.com/#download). Für den Zero 2 W brauchst du das Image für Raspberry Pi 2/3/4/Zero 2 (ARMv8, 64 Bit, Debian 13 Trixie).
+* [Python 3](https://www.python.org/downloads/)
+* Den Setup-Assistenten: <a href={useBaseUrl('/downloads/alarmiator-wallboard-setup.py')} download="alarmiator-wallboard-setup.py">alarmiator-wallboard-setup.py herunterladen</a>
+
+**Zugangsdaten**
+
+* **Adresse deines Wallboards.** Öffne unter **Wallboards → Wallboardprofile** das gewünschte Profil und kopiere im Abschnitt **Zugang** die **Adresse**. Sie muss mit `https://` beginnen. Ein Profil legst du unter [Wallboard - Konfiguration](/docs/wallboard-konfiguration) an.
+* **Name und Passwort des WLANs**, in dem der Pi zum ersten Mal startet. Es muss Internetzugang haben.
+* Auf Wunsch ein **zweites WLAN**, zum Beispiel das im Gerätehaus, wenn du den Pi zu Hause vorbereitest.
+
+<InfoBox type="info" title="Welche WLANs funktionieren?">
+Der Assistent unterstützt WPA2 mit Passwort (WPA2-Personal). Der Zero 2 W kann nur 2,4 GHz. Nicht unterstützt werden reine WPA3-Netze, WPA2-Enterprise, offene Netze und Netze mit Anmeldeseite. Der Netzwerkanschluss (LAN) wird bei der Einrichtung abgeschaltet.
+</InfoBox>
+
+## Einrichten
+
+### 1. DietPi auf die SD-Karte schreiben
+
+1. Starte den Raspberry Pi Imager und wähle dein Raspberry-Pi-Modell.
+2. Wähle beim Betriebssystem **Eigenes Image** und dann die heruntergeladene Datei (`.img.xz`). Entpacken musst du sie nicht.
+3. Wähle die SD-Karte. **Alle Daten darauf werden gelöscht**, prüfe also genau, ob es die richtige ist.
+4. Überspringe die Anpassungen des Betriebssystems, falls der Imager sie anbietet. Das übernimmt der Assistent.
+5. Schreibe das Image und warte die Überprüfung ab.
+
+<InfoBox type="danger" title="Den Pi noch nicht starten">
+Der Assistent muss vor dem ersten Start laufen. Hat der Pi schon einmal mit der Karte gestartet, schreibe das Image neu.
+</InfoBox>
+
+### 2. Ordner auf der SD-Karte finden
+
+Nimm die Karte heraus und stecke sie wieder in den Computer. Suche das Laufwerk, auf dem `dietpi.txt` und `dietpi-wifi.txt` liegen, und notiere den Pfad. Der Name kann je nach Image abweichen.
+
+| Betriebssystem | Beispiel |
+| --- | --- |
+| macOS | `/Volumes/NO NAME` |
+| Windows | `E:\` |
+| Linux | `/media/benutzer/NO NAME` |
+
+Gib den Pfad im Assistenten genau so ein, auch mit Leerzeichen. Setze keinen Backslash vor das Leerzeichen: Den fügt das Terminal auf dem Mac ein, wenn du den Ordner ins Fenster ziehst.
+
+### 3. Assistenten starten
+
+Öffne ein Terminal in dem Ordner, in dem der Assistent liegt. Administratorrechte brauchst du normalerweise nicht.
+
+**macOS und Linux**
+
+```bash
+cd ~/Downloads
+python3 alarmiator-wallboard-setup.py
+```
+
+**Windows (PowerShell)**
+
+```powershell
+cd "$HOME\Downloads"
+py -3 .\alarmiator-wallboard-setup.py
+```
+
+Kennt Windows den Befehl `py` nicht, nimm `python` statt `py -3`.
+
+### 4. Fragen beantworten
+
+| Eingabe | Was du einträgst |
+| --- | --- |
+| Pfad zur DietPi-Konfigurationspartition | Den Ordner aus Schritt 2 |
+| Hostname | Eindeutiger Name des Geräts, z. B. `WALLBOARD-HALLE`. Erlaubt sind bis zu 63 Buchstaben, Ziffern und Bindestriche, am Anfang und Ende kein Bindestrich. |
+| Wallboard-URL | Die vollständige Adresse aus dem Wallboardprofil |
+| Erstes WLAN | Name (SSID) und Passwort des WLANs, in dem der Pi zuerst startet |
+| Zweites WLAN | Ein weiteres WLAN mit anderem Namen, oder leer lassen und Enter drücken |
+| Neues Passwort für root und dietpi | 16 bis 64 Buchstaben und Ziffern, ohne Umlaute und Sonderzeichen. Du brauchst es später für die Wartung. |
+
+Passwörter gibst du zweimal ein, sie werden dabei nicht angezeigt. Prüfe am Ende die Zusammenfassung und bestätige mit `ja`. Erst dann werden die Dateien geschrieben.
+
+Bricht der Assistent beim Schreiben mit einem Fehler ab, starte den Pi nicht mit dieser Karte, sondern schreibe das Image neu.
+
+<InfoBox type="warning" title="Zugangsdaten auf der Karte">
+WLAN-Passwörter, Systempasswort und Wallboard-Adresse liegen bis zum ersten Start im Klartext auf der SD-Karte. Die Adresse enthält das Token deines Wallboards: Wer sie kennt, sieht dein Wallboard. Gib beides nicht aus der Hand. Der Assistent selbst sendet keine Daten.
+</InfoBox>
+
+### 5. Zum ersten Mal starten
+
+1. Wirf die Karte am Computer aus und stecke sie in den ausgeschalteten Pi.
+2. Schließe den Monitor an, schalte ihn ein und wähle den richtigen HDMI-Eingang.
+3. Verbinde den Pi mit dem Strom und warte.
+
+Der Pi verbindet sich mit dem WLAN, aktualisiert sich, installiert den Browser Chromium und richtet den Autostart ein. Auf dem Zero 2 W dauert das **20 bis 40 Minuten oder länger**. Trenne ihn währenddessen nicht vom Strom.
+
+Danach sollte dein Wallboard im Vollbild erscheinen. Ist die Installation fertig, aber das Wallboard bleibt aus, starte den Pi einmal [per SSH](#per-ssh-verbinden) mit `reboot` neu.
+
+## Per SSH verbinden
+
+Tests und Wartung machst du über das Netzwerk. Die IP-Adresse des Pi findest du in der Geräteliste deines Routers unter dem gewählten Hostnamen.
+
+```bash
+ssh root@192.168.1.185
+```
+
+Ersetze die Beispieladresse durch deine. Das Passwort ist das Systempasswort aus dem Assistenten. Beim ersten Mal fragt SSH, ob du dem Gerät vertraust. Nach einer Neuinstallation ändert sich der Fingerabdruck.
+
+Gib SSH nicht über eine Portweiterleitung ins Internet frei.
+
+## Funktionstests
+
+Führe die Befehle per SSH als `root` aus.
+
+### WLAN
+
+```bash
+wpa_cli -i wlan0 list_networks
+systemctl status dietpi-wifi-monitor --no-pager
+```
+
+Der erste Befehl zeigt alle hinterlegten WLANs, das verbundene ist mit `[CURRENT]` markiert. Der zweite sollte `active (running)` melden. Der WLAN-Wächter funktioniert nur, wenn dein Router auf Ping antwortet.
+
+### Browser-Wächter
+
+Prüfe zuerst, ob der Timer aktiv ist:
+
+```bash
+systemctl list-timers alarmiator-watchdog.timer
+```
+
+Simuliere dann einen Absturz:
+
+```bash
+pkill -TERM -u dietpi -x chromium
+```
+
+Das Wallboard verschwindet und sollte nach etwa zwei Minuten wieder da sein. Die erste Prüfung läuft drei Minuten nach dem Systemstart, danach ungefähr jede Minute. Im Protokoll steht anschließend `Chromium not running. Restarting kiosk session.`:
+
+```bash
+journalctl -u alarmiator-watchdog.service -n 20 --no-pager
+```
+
+<InfoBox type="info" title="Was der Wächter nicht erkennt">
+Er bemerkt nur einen beendeten Browser. Eine eingefrorene Seite oder ein weißer Bildschirm bei laufendem Browser fällt ihm nicht auf.
+</InfoBox>
+
+### Bildschirmabschaltung
+
+```bash
+runuser -u dietpi -- env DISPLAY=:0 XAUTHORITY=/home/dietpi/.Xauthority xset q
+```
+
+Bei **Screen Saver** sollte `timeout: 0` stehen. Schalte auch die Abschaltautomatik am Fernseher oder Monitor aus und lass das Wallboard mehrere Stunden laufen.
+
+### Temperatur und Stromversorgung
+
+```bash
+vcgencmd measure_temp
+vcgencmd get_throttled
+```
+
+`throttled=0x0` ist gut. Andere Werte deuten auf ein zu schwaches Netzteil oder Überhitzung hin.
+
+## Checkliste vor der Inbetriebnahme
+
+- [ ] Das Wallboard startet nach einem Neustart von selbst.
+- [ ] Die WLAN-Verbindung am endgültigen Standort funktioniert.
+- [ ] Der Zugriff per SSH funktioniert.
+- [ ] Die Anzeige ist vollständig und aktuell, ohne Adressleiste.
+- [ ] Ein Probealarm erscheint auf dem Wallboard.
+- [ ] Der Bildschirm bleibt dauerhaft an.
+- [ ] WLAN-Wächter und Browser-Wächter sind aktiv, der simulierte Absturz ist bestanden.
+- [ ] Temperatur und Stromversorgung sind unauffällig.
+- [ ] Ein Testbetrieb über mehrere Stunden lief ohne Störung.
+
+Für weitere Wallboards wiederholst du die Einrichtung mit einem eigenen Hostnamen. Kopiere keine fertige SD-Karte: Sie enthält Zugangsdaten und gerätespezifische Schlüssel.
+
+## Wartung
+
+### Andere Wallboard-Adresse eintragen
+
+Das ist zum Beispiel nötig, wenn du das Token neu generiert hast. Halte zuerst den Browser-Wächter an, sonst startet er das Wallboard sofort wieder:
+
+```bash
+systemctl disable --now alarmiator-watchdog.timer
+dietpi-autostart
+```
+
+Wähle Option **11** (Chromium ohne Desktop), trage die neue Adresse ein und wähle den Benutzer `dietpi`. Schalte den Wächter danach wieder ein:
+
+```bash
+systemctl enable --now alarmiator-watchdog.timer
+reboot
+```
+
+### WLAN ändern
+
+Starte `dietpi-config` und ändere dort die WLAN-Einstellungen. Die SSH-Verbindung kann dabei abbrechen, halte deshalb Tastatur und Monitor bereit. Änderungen in den Dateien aus der Ersteinrichtung wirken nach dem ersten Start nicht mehr.
+
+### Neu starten und ausschalten
+
+`reboot` startet den Pi neu, `poweroff` fährt ihn herunter. Warte nach `poweroff`, bis er aus ist, bevor du den Strom trennst.
+
+## Fehlerbehebung
+
+| Problem | Lösung |
+| --- | --- |
+| `dietpi.txt` ist nicht zu finden | Stecke die Karte neu ein und prüfe alle Laufwerke. Wurde der Pi damit schon gestartet, schreibe das Image neu. |
+| „Keine DietPi-Konfigurationspartition gefunden“ | Der Pfad stimmt nicht. Prüfe ihn, vor allem Leerzeichen und Backslashes. |
+| „Unbekannte oder mehrdeutige Option“ | Das Image passt nicht zum Assistenten. Verwende DietPi v10. |
+| „Erwartet ein frisches, nicht automatisiertes DietPi-Image“ oder „Ein First-Boot-Skript existiert bereits“ | Die Karte wurde schon vorbereitet. Schreibe das Image neu. |
+| Der Pi verbindet sich nicht mit dem WLAN | Prüfe Name, Passwort, 2,4 GHz und WPA2. Schließe Monitor und Tastatur an, um Meldungen zu sehen. |
+| SSH ist nicht erreichbar | Prüfe die IP-Adresse und ob Firewall oder getrennte Netze den Zugriff verhindern. |
+| Die Installation dauert sehr lange | Solange auf dem Monitor etwas passiert, warte ab und schalte nicht aus. |
+| Der Browser zeigt einen Fehler oder eine leere Seite | Öffne die Wallboard-Adresse am PC. Klappt es dort, prüfe Internetverbindung und Uhrzeit des Pi. |
+| Der Browser startet nicht | Kontrolliere mit `dietpi-autostart`, ob Option 11 und der Benutzer `dietpi` gewählt sind. Starte dann neu. |
+| Der Browser-Wächter fehlt | Die Einrichtung wurde nicht vollständig abgeschlossen. Sieh im Protokoll nach. |
+
+Das Protokoll der Erstinstallation zeigst du so an:
+
+```bash
+tail -n 80 /var/lib/dietpi/logs/dietpi-firstrun-setup.log
+```
+
+Entferne Adressen, Token und Passwörter, bevor du Auszüge daraus in der [Community](https://community.alarmiator.de) veröffentlichst.
+
+<RelatedLinks
+  links={[
+    {
+      title: "Wallboard - Konfiguration",
+      to: "/docs/wallboard-konfiguration",
+      description: "Profil anlegen und Adresse kopieren"
+    },
+    {
+      title: "Wallboard-Builder",
+      to: "/docs/wallboard-builder",
+      description: "Festlegen, was das Wallboard anzeigt"
+    },
+    {
+      title: "Bewegungsmelder installieren",
+      to: "/docs/installationseinesbewegungsmelders",
+      description: "Bildschirm nur bei Bewegung einschalten"
+    }
+  ]}
+/>

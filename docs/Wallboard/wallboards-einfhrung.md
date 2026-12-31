@@ -40,7 +40,7 @@ Das Wallboard wird über einen Browser geladen und im Vollbild angezeigt. Daher 
 
 
 
-Der Raspberry Pi Zero W2 ist mit gerade einmal 15 EUR das günstigste Abspielgerät und reicht für die Darstellung absolut aus. Einen Artikel wie Du einen Raspberry Pi als Wallboard-Client installierst findest Du auch hier im Handbuch.
+Der Raspberry Pi Zero W2 ist mit gerade einmal 15 EUR das günstigste Abspielgerät und reicht für die Darstellung absolut aus. Wie Du ihn weitgehend automatisch einrichtest, steht unter [Wallboard auf dem Raspberry Pi einrichten](/docs/wallboard-raspberry-dietpi).
 
 
 
