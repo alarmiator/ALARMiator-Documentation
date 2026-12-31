@@ -206,6 +206,7 @@ const sidebars: SidebarsConfig = {
         'Wallboard/wallboards-einfhrung',
         'Wallboard/wallboard-konfiguration',
         'Wallboard/Wallboard-Builder',
+        'Wallboard/wallboard-raspberry-dietpi',
         'installationaufbasisraspberrypizerow2',
         {
           type: 'category',

@@ -1,9 +1,13 @@
 ---
-title: "Installation auf Basis Raspberry Pi Zero W2"
+title: "Installation auf Basis Raspberry Pi Zero W2 (Chilipie)"
 slug: /installation-auf-basis-raspberry-pi-zero-w2
 ---
 
-# Installation auf Basis Raspberry Pi Zero W2
+# Installation auf Basis Raspberry Pi Zero W2 (Chilipie)
+
+<InfoBox type="tip" title="Es geht auch einfacher">
+Diese Seite beschreibt die ältere Einrichtung von Hand mit Chilipie. Für neue Wallboards gibt es einen Setup-Assistenten auf Basis von DietPi: [Wallboard auf dem Raspberry Pi einrichten](/docs/wallboard-raspberry-dietpi).
+</InfoBox>
 
 Der neue Raspberry Pi Zero 2W bietet sich perfekt als Wallboard-Monitor Hardware an. Der kleine Einplatinencomputer liegt bei ca. 15 EUR Verkaufspreis bei einschlägigen Versandhändlern. Durch seine kleine Baugröße findet er auch direkt hinter einem Monitor / Fernseher Platz und er bietet alle Anschlüsse, die man für den Betrieb eines abgesetzten Wallboard benötigt.
 
